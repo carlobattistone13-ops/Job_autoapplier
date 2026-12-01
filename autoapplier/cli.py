@@ -326,17 +326,17 @@ def cmd_match(cfg, args):
 
     # most promising first (keywords, company fit grade, preferred locations), then newest
     candidates.sort(key=lambda j: relevance(j, prefs), reverse=True)
-    limit = args.limit or cfg["llm"].get("max_jobs_per_run", 150)
-    if len(candidates) > limit:
-        print(f"Taking the {limit} most relevant (raise llm.max_jobs_per_run or pass --limit for more).")
-        candidates = candidates[:limit]
-
     missing = has_key(cfg) if not (cfg["llm"].get("fallback")) else None
     if missing:
         print(f"No model key ({missing} is not set): {len(candidates)} jobs wait to be scored.\n"
               f"Set the key, then run `python -m autoapplier resume`.")
+        cfg["_out_of_credit"] = True
         save_tracker(cfg)
         return
+    limit = args.limit or cfg["llm"].get("max_jobs_per_run", 150)
+    if len(candidates) > limit:
+        print(f"Taking the {limit} most relevant (raise llm.max_jobs_per_run or pass --limit for more).")
+        candidates = candidates[:limit]
 
     # stage 2: fetch full descriptions where needed, description rules
     ready = []
@@ -418,7 +418,7 @@ def cmd_match(cfg, args):
 def waiting(db) -> int:
     """Jobs that passed the free filters and still need a score."""
     return db.c.execute("SELECT COUNT(*) FROM jobs WHERE active=1 AND score IS NULL AND "
-                        "(prefilter IS NULL OR prefilter='pass')").fetchone()[0]
+                        "prefilter='pass'").fetchone()[0]
 
 
 def cmd_letters(cfg, args):
@@ -482,8 +482,31 @@ def cmd_report(cfg, args):
         print(f"{n} top matches you haven't seen yet (marked NEW in the report). After looking at them: "
               "Seen = Yes in the tracker, or `python -m autoapplier seen`.")
     if args.open:
-        import webbrowser
-        webbrowser.open(path.as_uri())
+        open_in_browser(path)
+
+
+def open_in_browser(path: Path):
+    """Open a local page in the web browser. On Windows, .html files may be set to open in an editor
+    (e.g. VS Code): use the browser registered for web links instead."""
+    import webbrowser
+    if sys.platform == "win32":
+        try:
+            import shlex
+            import subprocess
+            import winreg
+            key = r"Software\Microsoft\Windows\Shell\Associations\UrlAssociations\https\UserChoice"
+            with winreg.OpenKey(winreg.HKEY_CURRENT_USER, key) as k:
+                prog = winreg.QueryValueEx(k, "ProgId")[0]
+            with winreg.OpenKey(winreg.HKEY_CLASSES_ROOT, prog + r"\shell\open\command") as k:
+                cmd = winreg.QueryValueEx(k, "")[0]
+            exe = shlex.split(cmd, posix=False)[0].strip('"')
+            subprocess.Popen([exe, path.resolve().as_uri()], stdout=subprocess.DEVNULL,
+                             stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL,
+                             creationflags=getattr(subprocess, "DETACHED_PROCESS", 0))
+            return
+        except Exception:
+            pass
+    webbrowser.open(path.resolve().as_uri())
 
 
 def cmd_list(cfg, args):
@@ -626,11 +649,10 @@ def cmd_run(cfg, args):
 def cmd_resume(cfg, args):
     """Score what is still waiting, write letters, report: a run without the crawl."""
     if args.fn is cmd_resume:
-        n = waiting(get_db(cfg))
-        print(f"Resuming: {n} jobs wait for a score.")
+        print("Resuming: scoring the jobs still waiting (no new search).")
     cmd_match(cfg, args)
     if cfg.get("_out_of_credit"):
-        print("Letters skipped: the model is not available. They are written by `resume` later.")
+        print("Letters skipped: no model available. `resume` writes them once there is a key or credit.")
     elif not args.no_letters:
         cmd_letters(cfg, args)
     cmd_report(cfg, args)

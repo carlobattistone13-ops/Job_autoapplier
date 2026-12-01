@@ -92,7 +92,7 @@ def test_credit_runs_out_then_resume_continues(setup, monkeypatch, capsys):
     monkeypatch.setattr(llm_mod.requests, "post", post2)
     cli.main(["-c", cfg, "resume"])
     out = capsys.readouterr().out
-    assert "Resuming: 3 jobs wait for a score." in out and "Scored 3 jobs" in out
+    assert "Resuming" in out and "Scored 3 jobs" in out
     db = cli.get_db(cli.load_config(cfg))
     assert all(r["score"] == 80 for r in db.rows()) and all(r["letter_path"] for r in db.rows())
 
