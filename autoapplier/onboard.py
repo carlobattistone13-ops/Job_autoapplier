@@ -377,12 +377,20 @@ crawl:
   # search_terms: words used by Workday/SmartRecruiters searches (default depends on level)
 
 llm:
-  provider: "anthropic"          # or "huggingface" (HF_TOKEN) / "ollama" (local)
-  # key in the ANTHROPIC_API_KEY environment variable
+  provider: "anthropic"          # key in the ANTHROPIC_API_KEY environment variable
   score_model: "claude-haiku-5-5"
   letter_model: "claude-haiku-5-5"
+  # Hugging Face instead (key in HF_TOKEN):
+  #   provider: "huggingface"
+  #   score_model: "openai/gpt-oss-120b:cheapest"
+  #   letter_model: "openai/gpt-oss-120b:cheapest"
   concurrency: 1
   max_jobs_per_run: 80
+  # Optional: a second provider that takes over automatically when the first runs out of credit.
+  # fallback:
+  #   provider: "huggingface"
+  #   score_model: "openai/gpt-oss-120b:cheapest"
+  #   letter_model: "openai/gpt-oss-120b:cheapest"
 
 letters:
   length: "250-350 words, 3-4 short paragraphs"

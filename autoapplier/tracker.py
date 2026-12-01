@@ -20,14 +20,14 @@ from .models import Job
 
 log = logging.getLogger(__name__)
 
-KEYS = ["status", "applied_on", "notes", "score", "company", "title", "location", "link",
+KEYS = ["status", "seen", "applied_on", "notes", "score", "company", "title", "location", "link",
         "letter", "found", "online", "assessment", "id"]
 STATUS_ORDER = ["new", "shortlisted", "applied", "interview", "offer", "rejected", "skipped"]
 TEXT = {
     "en": {
         "file": "applications",
         "sheet": "Applications", "help_sheet": "How to use",
-        "columns": ["Status", "Applied on", "Notes", "Score", "Company", "Role", "Location", "Link",
+        "columns": ["Status", "Seen", "Applied on", "Notes", "Score", "Company", "Role", "Location", "Link",
                     "Letter", "Found on", "Still online", "Assessment", "ID"],
         "statuses": ["New", "To apply", "Applied", "Interview", "Offer", "Rejected", "Not interested"],
         "yes": "Yes", "no": "No", "open": "Open posting",
@@ -35,7 +35,8 @@ TEXT = {
         "help": [
             "How to use this file",
             "",
-            "1. Fill in only the yellow columns: Status, Applied on and Notes.",
+            "1. Fill in only the yellow columns: Status, Seen, Applied on and Notes.",
+            "   Seen = Yes: you have already looked at this job. Jobs not seen yet come first and are marked NEW in the report.",
             "2. When you send an application, set Status = Applied (an empty date becomes today).",
             "3. Statuses: {statuses}.",
             "4. For a job you don't want, use 'Not interested': it gets no letter and moves to the bottom.",
@@ -48,7 +49,7 @@ TEXT = {
     "it": {
         "file": "candidature",
         "sheet": "Candidature", "help_sheet": "Leggimi",
-        "columns": ["Stato", "Data candidatura", "Note", "Punteggio", "Azienda", "Ruolo", "Luogo", "Link",
+        "columns": ["Stato", "Vista", "Data candidatura", "Note", "Punteggio", "Azienda", "Ruolo", "Luogo", "Link",
                     "Lettera", "Trovata il", "Ancora online", "Valutazione", "ID"],
         "statuses": ["Nuova", "Da candidarsi", "Candidato", "Colloquio", "Offerta ricevuta", "Rifiutato",
                      "Non interessa"],
@@ -57,7 +58,8 @@ TEXT = {
         "help": [
             "Come usare questo file",
             "",
-            "1. Compila solo le colonne gialle: Stato, Data candidatura e Note.",
+            "1. Compila solo le colonne gialle: Stato, Vista, Data candidatura e Note.",
+            "   Vista = Sì: l'offerta l'hai già guardata. Quelle non ancora viste vanno in cima e nel report hanno l'etichetta NUOVA.",
             "2. Quando invii una candidatura, metti Stato = Candidato (la data, se vuota, diventa quella di oggi).",
             "3. Gli stati: {statuses}.",
             "4. Per un'offerta che non ti interessa usa 'Non interessa': non riceverà lettere e finirà in fondo.",
@@ -74,6 +76,7 @@ STATUS = {l.lower(): s for t in TEXT.values() for l, s in zip(t["statuses"], STA
 STATUS.update({s: s for s in STATUS_ORDER})                     # internal names also accepted
 STATUS.update({"candidata": "applied", "candidatura inviata": "applied", "sent": "applied",
                "scartata": "skipped", "skip": "skipped", "no": "skipped", "": "new"})
+SEEN_WORDS = {"yes", "y", "sì", "si", "x", "✓", "✔", "true", "1", "seen", "vista", "visto", "ok"}
 DONE = ("applied", "interview", "offer", "rejected", "skipped")   # no letters / not "to do"
 _SEEN: dict[str, float] = {}  # file -> mtime when this process last read or wrote it
 SORT = {"interview": 0, "offer": 1, "shortlisted": 2, "new": 3, "applied": 4, "rejected": 5, "skipped": 6}
@@ -175,8 +178,10 @@ def sync_in(db: DB, cfg: dict, quiet: bool = False) -> dict:
         applied_on = _parse_date(r.get("applied_on"))
         notes = str(r.get("notes") or "").strip() or None
         uid = str(r.get("id") or "").strip()
+        seen = str(r.get("seen") or "").strip().lower() in SEEN_WORDS
         if uid:
-            cur = db.c.execute("SELECT status, applied_on, notes FROM jobs WHERE uid=?", (uid,)).fetchone()
+            cur = db.c.execute("SELECT status, applied_on, notes, seen_at FROM jobs WHERE uid=?",
+                               (uid,)).fetchone()
             if cur is None:
                 continue  # job from another database: ignore
             if status == "applied" and not applied_on and not cur["applied_on"]:
@@ -186,6 +191,9 @@ def sync_in(db: DB, cfg: dict, quiet: bool = False) -> dict:
             if (cur["status"], cur["applied_on"], cur["notes"]) != (status, applied_on, notes):
                 extra = {"status_changed": now()} if cur["status"] != status else {}
                 db.set(uid, status=status, applied_on=applied_on, notes=notes, **extra)
+                stats["updated"] += 1
+            if seen != bool(cur["seen_at"]):
+                db.set(uid, seen_at=now() if seen else None)
                 stats["updated"] += 1
             continue
         # a row added by hand: an application made outside the tool
@@ -200,7 +208,8 @@ def sync_in(db: DB, cfg: dict, quiet: bool = False) -> dict:
             stats["added"] += 1
         if status == "applied" and not applied_on:
             applied_on = today
-        db.set(job.uid, status=status, applied_on=applied_on, notes=notes, status_changed=now())
+        db.set(job.uid, status=status, applied_on=applied_on, notes=notes, status_changed=now(),
+               seen_at=now())
     db.commit()
     if not quiet and (stats["updated"] or stats["added"]):
         print(f"  Tracker: {stats['updated']} changes and {stats['added']} hand-added rows loaded from {path.name}")
@@ -214,7 +223,7 @@ def sync_in(db: DB, cfg: dict, quiet: bool = False) -> dict:
 def _rows(db: DB) -> list:
     rows = db.rows("status <> 'new' OR score IS NOT NULL OR prefilter = 'pass' OR source = 'manual'",
                    order="score DESC")
-    return sorted(rows, key=lambda r: (SORT.get(r["status"], 9), -(r["score"] or -1),
+    return sorted(rows, key=lambda r: (SORT.get(r["status"], 9), bool(r["seen_at"]), -(r["score"] or -1),
                                        r["company"] or "", r["title"] or ""))
 
 
@@ -229,6 +238,7 @@ def _record(r, data_dir: Path, t: dict) -> list:
     applied = r["applied_on"]
     return [
         dict(zip(STATUS_ORDER, t["statuses"])).get(r["status"], r["status"]),
+        t["yes"] if r["seen_at"] else "",
         datetime.fromisoformat(applied).date() if applied else None,
         r["notes"] or "",
         r["score"],
@@ -264,7 +274,7 @@ def export(db: DB, cfg: dict) -> Path | None:
             w.writerow(t["columns"])
             for rec in records:
                 rec = list(rec)
-                rec[1] = rec[1].strftime("%d/%m/%Y") if rec[1] else ""
+                rec[2] = rec[2].strftime("%d/%m/%Y") if rec[2] else ""
                 w.writerow(["" if v is None else v for v in rec])
     try:
         os.replace(tmp, path)
@@ -297,24 +307,25 @@ def _write_xlsx(path: Path, records: list, t: dict):
     for c in ws[1]:
         c.font = Font(bold=True)
         c.fill = head
-    for col in ("A", "B", "C"):
+    for col in ("A", "B", "C", "D"):
         ws[f"{col}1"].fill = PatternFill("solid", fgColor="FBE7A1")
-    widths = {"A": 18, "B": 16, "C": 34, "D": 10, "E": 24, "F": 46, "G": 24, "H": 15, "I": 30,
-              "J": 12, "K": 13, "L": 60, "M": 14}
+    widths = {"A": 18, "B": 8, "C": 16, "D": 34, "E": 10, "F": 24, "G": 46, "H": 24, "I": 15, "J": 30,
+              "K": 12, "L": 13, "M": 60, "N": 14}
     for k, v in widths.items():
         ws.column_dimensions[k].width = v
     for row in ws.iter_rows(min_row=2, max_row=n):
         for c in row:
-            c.alignment = Alignment(vertical="top", wrap_text=c.column_letter in "CFL")
-        for c in row[:3]:
+            c.alignment = Alignment(vertical="top", wrap_text=c.column_letter in ("D", "G", "M"))
+        for c in row[:4]:
             c.fill = fill_me
-        row[1].number_format = "DD/MM/YYYY"
-        link = row[7]
+        row[1].alignment = Alignment(vertical="top", horizontal="center")
+        row[2].number_format = "DD/MM/YYYY"
+        link = row[8]
         if link.value:
             link.hyperlink = link.value
             link.value = t["open"]
             link.style = "Hyperlink"
-        letter = row[8]
+        letter = row[9]
         if letter.value:
             letter.hyperlink = letter.value.replace("\\", "/")
             letter.style = "Hyperlink"
@@ -325,13 +336,16 @@ def _write_xlsx(path: Path, records: list, t: dict):
                         errorTitle=t["bad_title"], error=t["bad_msg"])
     ws.add_data_validation(dv)
     dv.add(f"A2:A{last}")
+    seen_dv = DataValidation(type="list", formula1=f'"{t["yes"]}"', allow_blank=True)
+    ws.add_data_validation(seen_dv)
+    seen_dv.add(f"B2:B{last}")
     # shortlisted, applied, interview, offer, rejected, not interested
     colors = dict(zip(st[1:], ["FFF3C4", "C8E6C9", "B3E5FC", "A5D6A7", "EEEEEE", "EEEEEE"]))
     for name, hexcol in colors.items():
-        ws.conditional_formatting.add(f"A2:M{last}", FormulaRule(
+        ws.conditional_formatting.add(f"A2:N{last}", FormulaRule(
             formula=[f'$A2="{name}"'], fill=PatternFill("solid", fgColor=hexcol)))
-    ws.freeze_panes = "D2"
-    ws.auto_filter.ref = f"A1:M{n}"
+    ws.freeze_panes = "C2"
+    ws.auto_filter.ref = f"A1:N{n}"
 
     info = wb.create_sheet(t["help_sheet"])
     lines = [l.format(statuses=", ".join(st)) for l in t["help"]]

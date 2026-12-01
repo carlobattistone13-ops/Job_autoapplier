@@ -132,8 +132,40 @@ def save_tracker(cfg):
 
 
 def make_llm(cfg, which: str):
-    from .llm import LLM, OpenAICompatLLM
+    """The configured model; with llm.fallback, a second provider takes over when the first runs out of credit."""
+    from .llm import FallbackLLM
+    fb = cfg["llm"].get("fallback")
+    if not fb:
+        return _make_one(cfg["llm"], which)
+    spec = dict(fb)
+    try:
+        first = _make_one(cfg["llm"], which)
+    except RuntimeError as e:  # no key for the main provider: go straight to the fallback
+        print(f"Main model unavailable ({e}); using the fallback.")
+        return _make_one(spec, which)
+    label = f"{spec.get('provider', 'anthropic')} / {spec.get(f'{which}_model') or 'default model'}"
+    return FallbackLLM(first, lambda: _make_one(spec, which), label)
+
+
+def has_key(cfg) -> str | None:
+    """None if the configured provider has a key (or needs none); otherwise what to set."""
+    import os
     l = cfg["llm"]
+    p = (l.get("provider") or "anthropic").lower()
+    if l.get("api_key") or p == "ollama" or "localhost" in str(l.get("base_url") or ""):
+        return None
+    if p in ("huggingface", "hf"):
+        return None if (os.environ.get("HF_TOKEN") or os.environ.get("HUGGINGFACE_HUB_TOKEN")) else "HF_TOKEN"
+    if p in ("openai", "openai-compatible"):
+        return None if os.environ.get("HF_TOKEN") else "HF_TOKEN (or llm.api_key)"
+    if l.get("foundry_resource") or os.environ.get("ANTHROPIC_FOUNDRY_RESOURCE"):
+        return None if (os.environ.get("ANTHROPIC_FOUNDRY_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")) \
+            else "ANTHROPIC_FOUNDRY_API_KEY"
+    return None if os.environ.get("ANTHROPIC_API_KEY") else "ANTHROPIC_API_KEY"
+
+
+def _make_one(l: dict, which: str):
+    from .llm import LLM, OpenAICompatLLM
     provider = (l.get("provider") or "anthropic").lower()
     if provider in ("huggingface", "hf", "openai", "ollama", "openai-compatible"):
         model = l.get(f"{which}_model") or "openai/gpt-oss-120b"
@@ -299,6 +331,13 @@ def cmd_match(cfg, args):
         print(f"Taking the {limit} most relevant (raise llm.max_jobs_per_run or pass --limit for more).")
         candidates = candidates[:limit]
 
+    missing = has_key(cfg) if not (cfg["llm"].get("fallback")) else None
+    if missing:
+        print(f"No model key ({missing} is not set): {len(candidates)} jobs wait to be scored.\n"
+              f"Set the key, then run `python -m autoapplier resume`.")
+        save_tracker(cfg)
+        return
+
     # stage 2: fetch full descriptions where needed, description rules
     ready = []
     for i, job in enumerate(candidates, 1):
@@ -334,8 +373,9 @@ def cmd_match(cfg, args):
     print(f"Scoring {len(unique)} jobs with {llm.model} ..." +
           (f" ({len(ready) - len(unique)} duplicate postings share a score)" if len(ready) > len(unique) else ""))
     done = 0
-    from .llm import FatalLLMError
+    from .llm import FatalLLMError, OutOfCredit
     ex = ThreadPoolExecutor(max_workers=cfg["llm"].get("concurrency", 1))
+    stopped = None
     try:
         score = guarded(scorer.score)
         futs = {ex.submit(score, j): j for j in unique}
@@ -345,6 +385,7 @@ def cmd_match(cfg, args):
                 a = f.result()
             except FatalLLMError as e:
                 print(f"\n{e}")
+                stopped = e
                 ex.shutdown(wait=False, cancel_futures=True)
                 break
             except Exception as e:
@@ -353,6 +394,7 @@ def cmd_match(cfg, args):
             for dup in groups[(j.company.lower(), j.title.strip().lower())]:
                 db.set(dup.uid, score=a["score"], recommendation=a.get("recommendation", ""),
                        analysis=json.dumps(a), scored_at=now())
+            db.commit()  # every score is kept, even if the run stops later
             done += 1
             if a["score"] >= cfg["preferences"].get("min_score", 70):
                 print(f"  {a['score']:>3}  {j.company} — {j.title}")
@@ -361,7 +403,22 @@ def cmd_match(cfg, args):
     db.commit()
     u = llm.usage
     print(f"Scored {done} jobs. Tokens: {u['input']} in, {u['output']} out, {u['cache_read']} cached.")
+    if isinstance(stopped, OutOfCredit):
+        left = waiting(db)
+        print(f"\nOut of credit: {done} scored this run, {left} still waiting. Everything so far is saved.\n"
+              f"When there is credit again (or after setting llm.fallback in config.yaml), run:\n"
+              f"  python -m autoapplier resume\n"
+              f"It continues where this run stopped, without crawling again.")
+        cfg["_out_of_credit"] = True
+    elif stopped:
+        cfg["_out_of_credit"] = True  # bad key / model: letters would fail the same way
     save_tracker(cfg)
+
+
+def waiting(db) -> int:
+    """Jobs that passed the free filters and still need a score."""
+    return db.c.execute("SELECT COUNT(*) FROM jobs WHERE active=1 AND score IS NULL AND "
+                        "(prefilter IS NULL OR prefilter='pass')").fetchone()[0]
 
 
 def cmd_letters(cfg, args):
@@ -383,7 +440,7 @@ def cmd_letters(cfg, args):
     for r in rows:  # same posting in several cities: one letter
         groups.setdefault((r["company"].lower(), r["title"].strip().lower()), []).append(r)
     print(f"Writing {len(groups)} cover letters with {llm.model} ...")
-    from .llm import FatalLLMError
+    from .llm import FatalLLMError, OutOfCredit
     ex = ThreadPoolExecutor(max_workers=cfg["llm"].get("concurrency", 1))
     try:
         write = guarded(w.write)
@@ -396,6 +453,9 @@ def cmd_letters(cfg, args):
                 path = f.result()
             except FatalLLMError as e:
                 print(f"\n{e}")
+                if isinstance(e, OutOfCredit):
+                    print("Letters written so far are saved. When there is credit again: "
+                          "python -m autoapplier resume")
                 ex.shutdown(wait=False, cancel_futures=True)
                 break
             except Exception as e:
@@ -404,6 +464,7 @@ def cmd_letters(cfg, args):
             for d in g:
                 db.set(d["uid"], letter_path=str(path),
                        status="shortlisted" if d["status"] == "new" else d["status"])
+            db.commit()
             print(f"  {r['score']:>3}  {r['company']} — {r['title']}  ->  {path.name}")
     finally:
         ex.shutdown(wait=True, cancel_futures=True)
@@ -416,6 +477,10 @@ def cmd_report(cfg, args):
                         min_score=args.min_score or 0)
     print(f"Report: {path}")
     save_tracker(cfg)
+    n = unseen_best(cfg)
+    if n:
+        print(f"{n} top matches you haven't seen yet (marked NEW in the report). After looking at them: "
+              "Seen = Yes in the tracker, or `python -m autoapplier seen`.")
     if args.open:
         import webbrowser
         webbrowser.open(path.as_uri())
@@ -423,13 +488,43 @@ def cmd_report(cfg, args):
 
 def cmd_list(cfg, args):
     min_score = args.min_score if args.min_score is not None else cfg["preferences"].get("min_score", 70)
-    for r in get_db(cfg).rows("active=1 AND score >= ?", (min_score,)):
-        print(f"{r['score']:>3}  {r['status']:<11} {r['company'][:22]:<22} {r['title'][:60]:<60} {r['uid']}")
+    where = "active=1 AND score >= ?" + (" AND seen_at IS NULL" if args.new else "")
+    for r in get_db(cfg).rows(where, (min_score,)):
+        new = "  " if r["seen_at"] else "* "
+        print(f"{new}{r['score']:>3}  {r['status']:<11} {r['company'][:22]:<22} {r['title'][:60]:<60} {r['uid']}")
+    print("(* = not seen yet; mark with `seen`, or Seen = Yes in the tracker)")
+
+
+def unseen_best(cfg) -> int:
+    min_score = cfg["preferences"].get("min_score", 70)
+    return get_db(cfg).c.execute("SELECT COUNT(*) FROM jobs WHERE active=1 AND score >= ? AND seen_at IS NULL "
+                                 "AND status IN ('new','shortlisted')", (min_score,)).fetchone()[0]
+
+
+def cmd_seen(cfg, args):
+    db = get_db(cfg)
+    if args.uid:
+        uids = args.uid
+    else:
+        min_score = args.min_score if args.min_score is not None else cfg["preferences"].get("min_score", 70)
+        uids = [r["uid"] for r in db.rows("active=1 AND score >= ? AND seen_at IS NULL", (min_score,))]
+    for uid in uids:
+        db.set(uid, seen_at=now())
+    db.commit()
+    print(f"Marked {len(uids)} job(s) as seen. New matches from later runs will stand out.")
+    save_tracker(cfg)
 
 
 def cmd_mark(cfg, args):
     db = get_db(cfg)
     from datetime import date
+    if args.status in ("seen", "unseen"):
+        for uid in args.uid:
+            db.set(uid, seen_at=now() if args.status == "seen" else None)
+        db.commit()
+        print(f"Marked {len(args.uid)} job(s) as {args.status}.")
+        save_tracker(cfg)
+        return
     for uid in args.uid:
         extra = {"applied_on": date.today().isoformat()} if args.status == "applied" else {}
         db.set(uid, status=args.status, status_changed=now(), **extra)
@@ -460,6 +555,7 @@ def cmd_stats(cfg, args):
     passed = q("SELECT COUNT(*) FROM jobs WHERE active=1 AND prefilter='pass'")
     print(f"Passed prefilter: {passed}")
     print(f"Scored:           {q('SELECT COUNT(*) FROM jobs WHERE active=1 AND score IS NOT NULL')}")
+    print(f"Waiting to score: {waiting(db)}  (python -m autoapplier resume)")
     print(f"Scored 75+:       {q('SELECT COUNT(*) FROM jobs WHERE active=1 AND score>=75')}")
     print(f"With letters:     {q('SELECT COUNT(*) FROM jobs WHERE letter_path IS NOT NULL')}")
     print("\nPer company:")
@@ -524,8 +620,18 @@ def cmd_detect(cfg, args):
 
 def cmd_run(cfg, args):
     cmd_crawl(cfg, args)
+    cmd_resume(cfg, args)
+
+
+def cmd_resume(cfg, args):
+    """Score what is still waiting, write letters, report: a run without the crawl."""
+    if args.fn is cmd_resume:
+        n = waiting(get_db(cfg))
+        print(f"Resuming: {n} jobs wait for a score.")
     cmd_match(cfg, args)
-    if not args.no_letters:
+    if cfg.get("_out_of_credit"):
+        print("Letters skipped: the model is not available. They are written by `resume` later.")
+    elif not args.no_letters:
         cmd_letters(cfg, args)
     cmd_report(cfg, args)
 
@@ -535,6 +641,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="autoapplier",
                                  description="Crawl career sites, match jobs to your CV, draft cover letters.")
     ap.add_argument("-c", "--config", help="config file (default: the only profile, or ./config.yaml)")
+    ap.add_argument("--log", help="also write everything printed to this file")
     ap.add_argument("-p", "--profile", help="name of a folder in profiles/, e.g. -p mario-rossi")
     ap.add_argument("-v", "--verbose", action="store_true")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -582,14 +689,27 @@ def main(argv=None):
     s.add_argument("--open", action="store_true")
     s.set_defaults(fn=cmd_run)
 
+    s = sub.add_parser("resume", help="continue after the credit ran out: score what is left, letters, report")
+    s.add_argument("--limit", type=int)
+    s.add_argument("--min-score", type=int)
+    s.add_argument("--no-letters", action="store_true")
+    s.add_argument("--open", action="store_true")
+    s.set_defaults(fn=cmd_resume, rescore=False, redo=False)
+
     s = sub.add_parser("list", help="print matches in the terminal")
     s.add_argument("--min-score", type=int)
+    s.add_argument("--new", action="store_true", help="only the ones not marked as seen")
     s.set_defaults(fn=cmd_list)
 
-    s = sub.add_parser("mark", help="set status: applied, skipped, interview, rejected ...")
+    s = sub.add_parser("mark", help="set status (applied, skipped, interview, rejected ...) or seen / unseen")
     s.add_argument("status")
     s.add_argument("uid", nargs="+")
     s.set_defaults(fn=cmd_mark)
+
+    s = sub.add_parser("seen", help="mark the current best matches as already seen (or given ids)")
+    s.add_argument("uid", nargs="*", help="job ids; none = every match at or above min_score")
+    s.add_argument("--min-score", type=int)
+    s.set_defaults(fn=cmd_seen)
 
     s = sub.add_parser("tracker", help="rewrite data/candidature.xlsx (after editing it, or if it was open)")
     s.set_defaults(fn=cmd_tracker)
@@ -616,10 +736,35 @@ def main(argv=None):
     s.set_defaults(fn=cmd_detect, no_config=True)
 
     args = ap.parse_args(argv)
+    if args.log:
+        sys.stdout = Tee(sys.stdout, open(args.log, "w", encoding="utf-8"))
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.WARNING,
-                        format="%(levelname)s %(name)s: %(message)s")
+                        format="%(levelname)s %(name)s: %(message)s", stream=sys.stdout)
     cfg = {} if getattr(args, "no_config", False) else load_config(find_config(args))
     args.fn(cfg, args)
+
+
+class Tee:
+    """Print to the console and to a log file at once (flushed line by line)."""
+
+    def __init__(self, console, file):
+        self.console, self.file = console, file
+
+    def write(self, s):
+        try:
+            self.console.write(s)
+        except UnicodeEncodeError:  # old Windows consoles
+            self.console.write(s.encode("ascii", "replace").decode())
+        self.file.write(s)
+        self.file.flush()
+        return len(s)
+
+    def flush(self):
+        self.console.flush()
+        self.file.flush()
+
+    def __getattr__(self, name):
+        return getattr(self.console, name)
 
 
 PROFILES = Path("profiles")

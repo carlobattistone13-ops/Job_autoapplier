@@ -135,6 +135,6 @@ def test_cli_init_import_and_full_run_with_profiles(in_tmp, monkeypatch, capsys)
     data = Path("profiles/anna-kowalczyk/data")
     assert len(list((data / "letters").glob("*.md"))) == 1 and (data / "report.html").exists()
     ws = openpyxl.load_workbook(data / "applications.xlsx")["Applications"]
-    assert [c.value for c in ws[1]][:3] == ["Status", "Applied on", "Notes"]
+    assert [c.value for c in ws[1]][:4] == ["Status", "Seen", "Applied on", "Notes"]
     assert ws.max_row == 2 and ws["A2"].value == "To apply"   # only the backend job passed the filters
     assert not Path("profiles/marta-silva/data/jobs.db").exists()  # profiles don't share data

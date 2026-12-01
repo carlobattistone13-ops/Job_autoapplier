@@ -26,15 +26,16 @@ input{flex:1;min-width:220px}main{padding:16px 32px 60px;display:grid;gap:12px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:13.5px}
 .cols h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
 .cols ul{margin:0;padding-left:18px}.links{margin-top:10px;display:flex;gap:14px;font-size:13.5px}
-.links a{color:var(--ink)}.pill{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:6px;color:var(--mute)}
+.links a{color:var(--ink)}.new{font-size:11px;font-weight:700;color:#fff;background:var(--good);border-radius:99px;padding:1px 8px;margin-right:6px;vertical-align:2px}
+.pill{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin-left:6px;color:var(--mute)}
 @media(max-width:700px){.cols{grid-template-columns:1fr}.job{grid-template-columns:1fr}}
 """
 
 JS = """
-const q=document.getElementById('q'),m=document.getElementById('min'),st=document.getElementById('st');
-function f(){const t=q.value.toLowerCase(),mn=+m.value,s=st.value;
-document.querySelectorAll('.job').forEach(e=>{const ok=e.dataset.text.includes(t)&&+e.dataset.score>=mn&&(!s||e.dataset.status===s);e.style.display=ok?'':'none'})}
-[q,m,st].forEach(x=>x.addEventListener('input',f));f();
+const q=document.getElementById('q'),m=document.getElementById('min'),st=document.getElementById('st'),sn=document.getElementById('sn');
+function f(){const t=q.value.toLowerCase(),mn=+m.value,s=st.value,v=sn.value;
+document.querySelectorAll('.job').forEach(e=>{const ok=e.dataset.text.includes(t)&&+e.dataset.score>=mn&&(!s||e.dataset.status===s)&&(!v||e.dataset.seen===v);e.style.display=ok?'':'none'})}
+[q,m,st,sn].forEach(x=>x.addEventListener('input',f));f();
 """
 
 
@@ -44,6 +45,7 @@ def _esc(s) -> str:
 
 def build(db: DB, out_path: str | Path, min_score: int = 0) -> Path:
     rows = db.rows("score IS NOT NULL AND active=1 AND score >= ?", (min_score,))
+    rows = sorted(rows, key=lambda r: (bool(r["seen_at"]), -r["score"]))  # not seen yet first
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     cards = []
@@ -60,10 +62,10 @@ def build(db: DB, out_path: str | Path, min_score: int = 0) -> Path:
             letter = f'<a href="{rel}">Cover letter</a>'
         text = f"{r['company']} {r['title']} {r['location']}".lower()
         cards.append(f"""
-<article class="job" data-score="{sc}" data-status="{_esc(r['status'])}" data-text="{_esc(text)}">
+<article class="job" data-score="{sc}" data-status="{_esc(r['status'])}" data-seen="{'seen' if r['seen_at'] else 'new'}" data-text="{_esc(text)}">
   <div class="score {cls}">{sc}</div>
   <div>
-    <a class="title" href="{_esc(r['url'])}" target="_blank" rel="noopener">{_esc(r['title'])}</a>
+    {'' if r['seen_at'] else '<span class="new">NEW</span>'}<a class="title" href="{_esc(r['url'])}" target="_blank" rel="noopener">{_esc(r['title'])}</a>
     <span class="pill">{_esc(r['recommendation'])}</span><span class="pill">{_esc(r['status'])}</span>{fit}
     <div class="meta">{_esc(r['company'])} · {_esc(r['location'])} · {_esc(r['posted'])} · {_esc(r['source'])}</div>
     <p class="sum">{_esc(a.get('summary'))}</p>
@@ -78,11 +80,12 @@ def build(db: DB, out_path: str | Path, min_score: int = 0) -> Path:
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Job matches</title>
 <style>{CSS}</style></head><body>
-<header><h1>Job matches</h1><p>{len(rows)} scored jobs · generated {datetime.now():%d %b %Y %H:%M}</p></header>
+<header><h1>Job matches</h1><p>{len(rows)} scored jobs · {sum(not r["seen_at"] for r in rows)} not seen yet · generated {datetime.now():%d %b %Y %H:%M}</p></header>
 <div class="bar"><input id="q" placeholder="Filter by company, title, location">
 <select id="min"><option value="0">Any score</option><option value="60">60+</option>
 <option value="75" selected>75+</option><option value="90">90+</option></select>
-<select id="st"><option value="">Any status</option>{opts}</select></div>
+<select id="st"><option value="">Any status</option>{opts}</select>
+<select id="sn"><option value="">Seen and not seen</option><option value="new">Not seen yet</option><option value="seen">Already seen</option></select></div>
 <main>{''.join(cards) or '<p>No scored jobs yet. Run <code>python -m autoapplier run</code>.</p>'}</main>
 <script>{JS}</script></body></html>"""
     out_path.write_text(doc, encoding="utf-8")

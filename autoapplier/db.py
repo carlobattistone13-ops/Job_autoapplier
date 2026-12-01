@@ -36,7 +36,8 @@ class DB:
         self.c.executescript(SCHEMA)
         # columns added later: keep databases from earlier versions working
         have = {r[1] for r in self.c.execute("PRAGMA table_info(jobs)")}
-        for col, typ in (("applied_on", "TEXT"), ("notes", "TEXT"), ("status_changed", "TEXT")):
+        for col, typ in (("applied_on", "TEXT"), ("notes", "TEXT"), ("status_changed", "TEXT"),
+                         ("seen_at", "TEXT")):
             if col not in have:
                 self.c.execute(f"ALTER TABLE jobs ADD COLUMN {col} {typ}")
         self.c.commit()

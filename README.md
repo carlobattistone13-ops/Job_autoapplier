@@ -24,6 +24,8 @@ python -m venv .venv
 .venv/bin/python -m pip install --no-deps -r requirements.txt
 ```
 
+Then, on Windows, double-click `run_autoapplier.bat` for each run (see step 5).
+
 Every package is pure Python, so this also works on locked-down Windows PCs that block unsigned DLLs
 (Smart App Control / Device Guard). Below, `python` means `.venv\Scripts\python.exe` (Windows) or
 `.venv/bin/python`; no need to "activate" the environment.
@@ -71,19 +73,66 @@ Try it first with the invented CVs in `examples/cvs/`.
 
 ## 3. Model key
 
-Scoring and letters need a language model. Default: Claude Haiku (cheap; a run of 80 jobs costs a few
-cents). Buy credits at platform.claude.com, create an API key, then:
+Scoring and letters need a language model. Without a key the program still searches and filters
+(free), and tells you how many jobs wait to be scored.
+
+**Claude (default).** Claude Haiku is cheap: a run of 80 jobs costs a few cents. Buy credits at
+platform.claude.com, create an API key, then store it once:
 
 ```bash
-# Windows PowerShell                       # macOS / Linux
-$env:ANTHROPIC_API_KEY="sk-ant-..."         export ANTHROPIC_API_KEY="sk-ant-..."
+setx ANTHROPIC_API_KEY "sk-ant-..."      # Windows (reopen the terminal afterwards)
+export ANTHROPIC_API_KEY="sk-ant-..."    # macOS / Linux (add it to ~/.zshrc or ~/.bashrc)
 ```
 
-(`setx ANTHROPIC_API_KEY "sk-ant-..."` stores it permanently on Windows.)
-Other options in `config.yaml` under `llm:`: Hugging Face (`provider: "huggingface"`, `HF_TOKEN`;
-the free monthly credit is tiny), Ollama on your own computer (`provider: "ollama"`), or Claude on
-Azure (`foundry_resource`). If the key is wrong or the credit runs out, the program stops at the first
-error and says why.
+**Hugging Face.** Create a token at huggingface.co → Settings → Access Tokens, with the permission
+*Make calls to Inference Providers*, then:
+
+```bash
+setx HF_TOKEN "hf_..."                   # Windows
+export HF_TOKEN="hf_..."                 # macOS / Linux
+```
+
+and in your `config.yaml`:
+
+```yaml
+llm:
+  provider: "huggingface"
+  score_model: "openai/gpt-oss-120b:cheapest"
+  letter_model: "openai/gpt-oss-120b:cheapest"
+```
+
+Free Hugging Face accounts get only $0.10 of credit a month: enough for a short test (`--limit 10`),
+not for regular use. PRO accounts get $2 a month and can pay for more.
+
+**Others.** Ollama on your own computer (`provider: "ollama"`, no key, needs a strong PC), or Claude
+on Azure (`foundry_resource` and `ANTHROPIC_FOUNDRY_API_KEY`).
+
+### When the credit runs out
+
+Nothing is lost. Every score and letter is saved as soon as it is made; the run stops at the first
+"no credit" answer (Hugging Face, Claude and Azure each say it differently: all are recognised) and
+prints how many jobs are still waiting. When you have credit again:
+
+```bash
+python -m autoapplier resume     # or double-click resume_autoapplier.bat
+```
+
+`resume` does not search again: it scores the jobs still waiting, writes their letters and rebuilds
+the report. `python -m autoapplier stats` shows how many are waiting.
+
+To keep going without stopping, add a second provider in `config.yaml`; it takes over automatically
+the moment the first one runs out (and is also used if the first has no key):
+
+```yaml
+llm:
+  provider: "huggingface"
+  score_model: "openai/gpt-oss-120b:cheapest"
+  letter_model: "openai/gpt-oss-120b:cheapest"
+  fallback:
+    provider: "anthropic"
+    score_model: "claude-haiku-5-5"
+    letter_model: "claude-haiku-5-5"
+```
 
 ## 4. Add companies
 
@@ -104,6 +153,13 @@ Workable, Phenom, Amazon Jobs, and plain careers pages (embedded job boards are 
 
 ## 5. Run
 
+On Windows the easiest way is to double-click **`run_autoapplier.bat`** (search, score, letters,
+report) or **`resume_autoapplier.bat`** (continue after the credit ran out). Each keeps what it printed
+in `run_log.txt` / `resume_log.txt`. Edit the `set OPTIONS=` line inside to add options such as
+`--fit A` or `--limit 20`, and `set PROFILE=` if you have several profiles.
+
+From a terminal:
+
 ```bash
 python -m autoapplier crawl          # free: fetch postings, no model used
 python -m autoapplier match --limit 3
@@ -118,7 +174,9 @@ run, most relevant first.
 
 | Command | What it does |
 |---|---|
-| `list` | best matches in the terminal, with their ids |
+| `resume` | continue after the credit ran out: score what is waiting, letters, report |
+| `list` / `list --new` | best matches in the terminal, with their ids (`--new`: only not seen yet) |
+| `seen` | mark all current best matches as seen (or `seen <id> ...`, `mark unseen <id>`) |
 | `applied` | the applications you have recorded |
 | `tracker` | rewrite the tracker now (e.g. if it was open in Excel during a run) |
 | `mark applied <id>` | same as the tracker, from the terminal (also `skipped`, `interview`, `rejected`) |
@@ -128,10 +186,14 @@ run, most relevant first.
 
 ## 6. Track your applications
 
-`data/applications.xlsx` lists every job that passed the filters. Fill in the three yellow columns:
-**Status** (New, To apply, Applied, Interview, Offer, Rejected, Not interested), **Applied on** and **Notes**.
-Every command reads the file first and rewrites it at the end, so:
+`data/applications.xlsx` lists every job that passed the filters. Fill in the four yellow columns:
+**Status** (New, To apply, Applied, Interview, Offer, Rejected, Not interested), **Seen**, **Applied on**
+and **Notes**. Every command reads the file first and rewrites it at the end, so:
 
+- **Seen = Yes** marks a job you have already looked at. Jobs not seen yet come first in the tracker
+  and in `list`, and carry a green **NEW** tag in the report (which can also show only those). So after
+  each run the new top matches stand out from the ones you already went through. From the terminal:
+  `python -m autoapplier seen` marks all current top matches as seen at once;
 - jobs marked *Applied*, *Interview*, *Offer*, *Rejected* or *Not interested* never get another letter;
 - an application made elsewhere (e-mail, LinkedIn) can be added as a row with Status, Company and Role;
 - sort and filter freely, but don't edit the ID column, and close the file before running a command.
@@ -145,6 +207,7 @@ Everything is also kept in `data/jobs.db`, so nothing is lost if the file is del
 data/report.html          ranked matches with strengths, gaps, links, filters
 data/letters/*.md         cover letters; *.tex too with `letters: latex: true` (Overleaf)
 data/applications.xlsx    your applications tracker
+run_log.txt, resume_log.txt   what the last run printed (Windows launchers)
 data/jobs.db              everything (SQLite)
 ```
 

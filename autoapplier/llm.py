@@ -56,6 +56,8 @@ class LLM:
                    "content-type": "application/json"}
         for attempt in range(8):
             r = requests.post(self.url, headers=headers, json=body, timeout=120)
+            if r.status_code >= 400 and out_of_credit(r.status_code, getattr(r, "text", "")):
+                raise_for(r.status_code, self.url, r.text)
             if r.status_code in (429, 500, 502, 503, 529):
                 time.sleep(min(60.0, float(r.headers.get("retry-after", 2 ** (attempt + 1)))))
                 continue
@@ -77,6 +79,22 @@ class FatalLLMError(RuntimeError):
     """Account/model problem: every further request would fail the same way."""
 
 
+class OutOfCredit(FatalLLMError):
+    """The account's credit or quota is used up: resume later, or switch to the fallback provider."""
+
+
+# How providers say "no credit left": Hugging Face 402, Anthropic 400 "credit balance is too low",
+# OpenAI-style 429 "insufficient_quota", Azure "quota"...
+CREDIT_WORDS = ("credit balance", "insufficient_quota", "insufficient quota", "exceeded your monthly",
+                "included credits", "out of credits", "no credits", "billing", "quota exceeded",
+                "exceeded your current quota", "payment required", "pre-paid credits", "prepaid credits")
+
+
+def out_of_credit(status: int, text: str) -> bool:
+    t = (text or "").lower()
+    return status == 402 or (status in (400, 403, 429) and any(w in t for w in CREDIT_WORDS))
+
+
 FATAL_HINTS = {
     401: "the API key/token is missing or not valid",
     402: "the account has no credits left (buy credits, or switch provider in config.yaml)",
@@ -87,6 +105,8 @@ FATAL_HINTS = {
 
 def raise_for(status: int, url: str, text: str):
     msg = f"{status} at {url}: {text[:300]}"
+    if out_of_credit(status, text):
+        raise OutOfCredit(f"Stopped: {FATAL_HINTS[402]}. ({msg})")
     if status in FATAL_HINTS:
         raise FatalLLMError(f"Stopped: {FATAL_HINTS[status]}. ({msg})")
     raise RuntimeError(f"Model API {msg}")
@@ -127,6 +147,8 @@ class OpenAICompatLLM:
             headers["authorization"] = f"Bearer {self.key}"
         for attempt in range(8):
             r = requests.post(self.url, headers=headers, json=body, timeout=180)
+            if r.status_code >= 400 and out_of_credit(r.status_code, getattr(r, "text", "")):
+                raise_for(r.status_code, self.url, r.text)
             if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(min(60.0, float(r.headers.get("retry-after", 2 ** (attempt + 1)))))
                 continue
@@ -139,6 +161,48 @@ class OpenAICompatLLM:
             msg = ((data.get("choices") or [{}])[0].get("message") or {})
             return strip_thinking(msg.get("content") or "")
         raise RuntimeError("Model API kept failing (rate limited / overloaded).")
+
+
+class FallbackLLM:
+    """Use `first` until it runs out of credit, then `make_second()` for the rest of the run."""
+
+    def __init__(self, first, make_second, label: str):
+        import threading
+        self.cur, self.make_second, self.label = first, make_second, label
+        self.switched = False
+        self.lock = threading.Lock()
+        self.used = [first]
+
+    @property
+    def model(self):
+        return self.cur.model
+
+    @property
+    def usage(self):
+        out = {"input": 0, "output": 0, "cache_read": 0}
+        for l in self.used:
+            for k in out:
+                out[k] += l.usage.get(k, 0)
+        return out
+
+    def complete(self, *a, **k):
+        cur = self.cur
+        try:
+            return cur.complete(*a, **k)
+        except OutOfCredit as e:
+            with self.lock:
+                if self.switched:
+                    if self.cur is cur:
+                        raise
+                else:
+                    try:
+                        second = self.make_second()
+                    except Exception as e2:  # no key for the fallback either
+                        raise OutOfCredit(f"{e} The fallback provider could not start: {e2}") from e
+                    print(f"\n  {cur.model}: out of credit. Continuing with the fallback, {self.label}.")
+                    self.cur, self.switched = second, True
+                    self.used.append(second)
+            return self.cur.complete(*a, **k)
 
 
 def strip_thinking(text: str) -> str:

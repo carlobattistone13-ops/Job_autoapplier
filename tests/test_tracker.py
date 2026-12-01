@@ -28,22 +28,24 @@ def test_export_edit_sync_roundtrip(tmp_path):
     wb = openpyxl.load_workbook(p)
     ws = wb["Candidature"]
     head = [c.value for c in ws[1]]
-    assert head[:3] == ["Stato", "Data candidatura", "Note"]
+    assert head[:4] == ["Stato", "Vista", "Data candidatura", "Note"]
     assert ws.max_row == 3  # unscored, failed job left out
-    assert ws["H2"].hyperlink.target.startswith("https://x/")
-    rows = {ws.cell(r, 5).value: r for r in range(2, ws.max_row + 1)}
+    assert ws["I2"].hyperlink.target.startswith("https://x/")
+    rows = {ws.cell(r, 6).value: r for r in range(2, ws.max_row + 1)}
     ws.cell(rows["GE"], 1, "Candidato")
-    ws.cell(rows["GE"], 3, "referral by Marta")
+    ws.cell(rows["GE"], 4, "referral by Marta")
+    ws.cell(rows["GE"], 2, "Sì")
     ws.cell(rows["Amgen"], 1, "Non interessa")
-    ws.append(["Colloquio", date(2026, 11, 2), "", None, "Medtronic", "R&D Intern", "Milan"])
+    ws.append(["Colloquio", "", date(2026, 11, 2), "", None, "Medtronic", "R&D Intern", "Milan"])
     wb.save(p)
 
     db2 = DB(tmp_path / "jobs.db")
     st = tracker.sync_in(db2, cfg)
-    assert st == {"updated": 2, "added": 1, "unknown_status": []}
+    assert st == {"updated": 3, "added": 1, "unknown_status": []}  # GE: status + seen
     ge = db2.rows("company='GE'")[0]
     assert ge["status"] == "applied" and ge["applied_on"] == date.today().isoformat()
-    assert ge["notes"] == "referral by Marta"
+    assert ge["notes"] == "referral by Marta" and ge["seen_at"]
+    assert db2.rows("company='Amgen'")[0]["seen_at"] is None
     assert db2.rows("company='Amgen'")[0]["status"] == "skipped"
     m = db2.rows("source='manual'")[0]
     assert (m["status"], m["applied_on"], m["title"]) == ("interview", "2026-11-02", "R&D Intern")
@@ -73,8 +75,8 @@ def test_csv_and_unknown_status(tmp_path, capsys):
     p = tracker.export(db, cfg)
     assert p.suffix == ".csv"
     text = p.read_text(encoding="utf-8-sig").splitlines()
-    assert text[0].startswith("Stato;Data candidatura;Note")
-    text[1] = "Candidato;15/11/2026;;" + text[1].split(";", 3)[3]
+    assert text[0].startswith("Stato;Vista;Data candidatura;Note")
+    text[1] = "Candidato;;15/11/2026;;" + text[1].split(";", 4)[4]
     text[2] = "boh;" + text[2].split(";", 1)[1]
     p.write_text("\n".join(text), encoding="utf-8-sig")
     st = tracker.sync_in(db, cfg)
@@ -99,3 +101,23 @@ def test_letters_skip_done_statuses():
     src = Path(__file__).parents[1].joinpath("autoapplier/cli.py").read_text()
     assert "'interview','offer'" in src
 
+
+
+def test_seen_flag_orders_and_cli(tmp_path, monkeypatch, capsys):
+    from autoapplier import cli
+    cfg, db = make(tmp_path)
+    monkeypatch.setattr(cli, "_DB", {str(tmp_path / "jobs.db"): db})
+    cfg.update(preferences={"min_score": 70}, llm={})
+    cli.cmd_list(cfg, type("A", (), {"min_score": None, "new": True})())
+    out = capsys.readouterr().out
+    assert "* " in out and "GE" in out and "Amgen" in out
+    cli.cmd_seen(cfg, type("A", (), {"uid": [], "min_score": 80})())  # only GE is 80+
+    assert "Marked 1 job(s) as seen" in capsys.readouterr().out
+    assert db.rows("company='GE'")[0]["seen_at"] and not db.rows("company='Amgen'")[0]["seen_at"]
+    ws = openpyxl.load_workbook(tracker.path_for(cfg)).worksheets[0]
+    order = [ws.cell(r, 6).value for r in range(2, ws.max_row + 1)]
+    assert order == ["Amgen", "GE"]  # not seen first, even with a lower score
+    assert ws.cell(3, 2).value == "Sì"
+    from autoapplier import report
+    html = report.build(db, tmp_path / "r.html").read_text()
+    assert html.count('class="new"') == 1 and "1 not seen yet" in html
