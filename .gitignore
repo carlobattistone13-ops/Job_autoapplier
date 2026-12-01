@@ -1,0 +1,14 @@
+# personal data: CVs, letters, trackers, databases
+profiles/*
+!profiles/README.md
+data/
+config.yaml
+*.db
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/

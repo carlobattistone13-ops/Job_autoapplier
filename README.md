@@ -1,0 +1,170 @@
+# autoapplier
+
+Give it your CV and a list of companies. It searches their careers sites, keeps the postings that fit
+you, scores each one against your CV with a language model, drafts a cover letter for the best matches,
+and keeps an Excel tracker of where you have applied.
+
+```
+your CV ─► init ─► profile (preferences guessed from the CV, editable)
+companies ─► crawl ─► free filters (level, field, location) ─► model scores vs CV ─► cover letters ─► report + tracker
+```
+
+It does **not** submit applications: you read every letter and apply yourself. LinkedIn is not included
+(its terms forbid automation).
+
+## 1. Install (once)
+
+Python 3.10+. In a terminal opened in this folder:
+
+```bash
+python -m venv .venv
+# Windows
+.venv\Scripts\python.exe -m pip install --no-deps -r requirements.txt
+# macOS / Linux
+.venv/bin/python -m pip install --no-deps -r requirements.txt
+```
+
+Every package is pure Python, so this also works on locked-down Windows PCs that block unsigned DLLs
+(Smart App Control / Device Guard). Below, `python` means `.venv\Scripts\python.exe` (Windows) or
+`.venv/bin/python`; no need to "activate" the environment.
+
+## 2. Create your profile from your CV
+
+```bash
+python -m autoapplier init --cv path/to/your_cv.pdf
+```
+
+The CV can be `.pdf`, `.docx`, `.txt` or `.md`. This creates `profiles/<your-name>/`:
+
+```
+profiles/your-name/
+  config.yaml        preferences guessed from your CV: check them
+  your_cv.pdf        a copy of the CV
+  companies.yaml     the companies to search
+  context/           about_me.md (facts not in the CV), transcript, past cover letters
+  data/              database, tracker, letters, report (filled by the runs)
+```
+
+What `init` works out from the CV:
+
+| Setting | Example | Effect |
+|---|---|---|
+| `level` | `internship` / `graduate` / `experienced` | which job titles are kept (interns don't see senior roles, and vice versa) |
+| `countries`, `preferred_locations` | `["Spain"]`, `["Madrid"]` | jobs elsewhere are dropped; preferred places are scored first |
+| `field_exclude` / `field_rescue` | sales, HR, legal ... / data, software ... | job areas unrelated to your CV are dropped for free |
+| `priority_keywords` | your skills and tools | postings mentioning them are scored first |
+| `target_roles`, `seniority`, `languages` | | given to the model when scoring |
+
+With a model key set (step 3) `init` asks the model to read the CV, which also fills in target roles
+and a better field filter; without one it uses simple rules. Either way, **open `config.yaml` and
+correct anything wrong** (e.g. add `"Europe"` to `countries` if you would move). To redo it later:
+`init --cv ... --force`.
+
+Write anything worth knowing that is not in the CV in `context/about_me.md` (availability, projects,
+work permit) and delete its first line. Put a transcript (`.md`, `.txt`, `.pdf`) in `context/` and your own
+past cover letters in `context/example_letters/`: letters will follow their tone and structure.
+
+Several people can use the same installation: each `init` makes a separate profile with its own data.
+With more than one profile, choose with `-p`: `python -m autoapplier -p anna-kowalczyk run`.
+
+Try it first with the invented CVs in `examples/cvs/`.
+
+## 3. Model key
+
+Scoring and letters need a language model. Default: Claude Haiku (cheap; a run of 80 jobs costs a few
+cents). Buy credits at platform.claude.com, create an API key, then:
+
+```bash
+# Windows PowerShell                       # macOS / Linux
+$env:ANTHROPIC_API_KEY="sk-ant-..."         export ANTHROPIC_API_KEY="sk-ant-..."
+```
+
+(`setx ANTHROPIC_API_KEY "sk-ant-..."` stores it permanently on Windows.)
+Other options in `config.yaml` under `llm:`: Hugging Face (`provider: "huggingface"`, `HF_TOKEN`;
+the free monthly credit is tiny), Ollama on your own computer (`provider: "ollama"`), or Claude on
+Azure (`foundry_resource`). If the key is wrong or the credit runs out, the program stops at the first
+error and says why.
+
+## 4. Add companies
+
+Edit `profiles/<you>/companies.yaml`, or import a list (CSV or Excel with a `name` column, `url` optional):
+
+```bash
+python -m autoapplier companies-import my_companies.xlsx
+python -m autoapplier resolve        # finds the careers page of companies without a url
+python -m autoapplier missing        # those it could not find: add the link by hand
+```
+
+`companies/healthcare_pharma_tech_europe.yaml` is a ready list of 532 European healthcare, pharma,
+medtech and tech companies (69 with careers links; its `fit` grades and notes reflect one biomedical-engineering student's priorities): `init --cv ... --companies companies/healthcare_pharma_tech_europe.yaml`.
+
+Supported career sites: Workday, Greenhouse, Lever, Ashby, SmartRecruiters, Personio, Recruitee,
+Workable, Phenom, Amazon Jobs, and plain careers pages (embedded job boards are detected automatically).
+`python -m autoapplier detect <url>` shows which crawler a link will use.
+
+## 5. Run
+
+```bash
+python -m autoapplier crawl          # free: fetch postings, no model used
+python -m autoapplier match --limit 3
+python -m autoapplier letters --min-score 0
+python -m autoapplier report --open  # check the scores and letters make sense
+python -m autoapplier run --open     # from then on: everything in one go
+```
+
+Re-running is incremental: only new postings are scored, postings that disappear are marked closed,
+and the same posting in several cities is scored once. At most `llm.max_jobs_per_run` jobs are scored per
+run, most relevant first.
+
+| Command | What it does |
+|---|---|
+| `list` | best matches in the terminal, with their ids |
+| `applied` | the applications you have recorded |
+| `tracker` | rewrite the tracker now (e.g. if it was open in Excel during a run) |
+| `mark applied <id>` | same as the tracker, from the terminal (also `skipped`, `interview`, `rejected`) |
+| `stats` | counts per stage and per company |
+| `letters --redo` / `match --rescore` | rewrite letters / scores after changing settings or model |
+| `profiles` | list profiles |
+
+## 6. Track your applications
+
+`data/applications.xlsx` lists every job that passed the filters. Fill in the three yellow columns:
+**Status** (New, To apply, Applied, Interview, Offer, Rejected, Not interested), **Applied on** and **Notes**.
+Every command reads the file first and rewrites it at the end, so:
+
+- jobs marked *Applied*, *Interview*, *Offer*, *Rejected* or *Not interested* never get another letter;
+- an application made elsewhere (e-mail, LinkedIn) can be added as a row with Status, Company and Role;
+- sort and filter freely, but don't edit the ID column, and close the file before running a command.
+
+Everything is also kept in `data/jobs.db`, so nothing is lost if the file is deleted or open.
+`tracker: language: it` gives Italian columns; `tracker: format: csv` a CSV file.
+
+## Output
+
+```
+data/report.html          ranked matches with strengths, gaps, links, filters
+data/letters/*.md         cover letters; *.tex too with `letters: latex: true` (Overleaf)
+data/applications.xlsx    your applications tracker
+data/jobs.db              everything (SQLite)
+```
+
+Letters only use facts from your CV and context files, but **always read and edit a letter before
+sending it**.
+
+## Privacy
+
+Your profile folder (CV, letters, tracker, database) stays on your computer: `profiles/` is ignored by
+git, so it is never committed. The CV and job postings are sent to the model provider you configure.
+
+## Development
+
+```bash
+python -m pip install pytest
+python -m pytest -q
+```
+
+Optional: `requirements-optional.txt` (Playwright, for careers pages that need JavaScript; compiled, so it
+may be blocked on locked-down PCs).
+
+Be a good citizen: the crawler uses public job-board endpoints with a delay between requests. Keep
+`crawl.delay_seconds` ≥ 0.5 and don't run it more than a few times a day.

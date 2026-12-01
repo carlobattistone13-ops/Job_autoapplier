@@ -1,0 +1,71 @@
+# Example profile config. `python -m autoapplier init --cv your_cv.pdf` writes one like this for you
+# in profiles/<name>/config.yaml; this file is only a reference.
+# Everything below is a guess from the CV: check it, especially preferences. Paths are relative to this file.
+
+profile:
+  name: "Your Name"
+  email: "you@example.com"
+  phone: "+00 000 000 0000"
+  location: "City, Country"
+  linkedin: ""
+  cv_path: "your_cv.pdf"
+  # Extra material for scoring and letters (.md, .txt, .pdf): facts not in the CV, transcript ...
+  context_files:
+    - "context/*.md"
+    - "context/*.txt"
+    - "context/*.pdf"
+
+preferences:
+  # internship | graduate | experienced: decides which job titles are kept (see autoapplier/presets.py).
+  # To fine-tune, set title_include / title_exclude lists here; they replace the defaults.
+  level: "graduate"
+  # Countries to search ("Europe" = all European countries). Delete to accept any location.
+  countries: ["Italy", "Europe"]
+  preferred_locations: ["Milan"]   # ranked first
+  allow_remote: true
+  allow_unknown_location: false
+  # Job areas to drop, unless the title also contains a word from field_rescue.
+  field_exclude: ["sales", "HR", "legal"]
+  field_rescue: ["data", "software"]
+  description_exclude: []
+  # Postings mentioning these are scored first.
+  priority_keywords: ["Python", "SQL", "machine learning"]
+
+  # Given to the model with the CV when scoring
+  target_roles:
+    - "Data analyst or data scientist, ideally in healthcare"
+  seniority: "MSc in ..., graduated 2026"
+  availability: "From March 2027"
+  work_authorization: "EU citizen"
+  languages: ["English (C1)", "Italian (native)"]
+  notes: ""
+  min_score: 70
+
+crawl:
+  delay_seconds: 0.5
+  # search_terms: words used by Workday/SmartRecruiters searches (default depends on level)
+
+llm:
+  provider: "anthropic"          # or "huggingface" (HF_TOKEN) / "ollama" (local)
+  # key in the ANTHROPIC_API_KEY environment variable
+  score_model: "claude-haiku-5-5"
+  letter_model: "claude-haiku-5-5"
+  concurrency: 1
+  max_jobs_per_run: 80
+
+letters:
+  length: "250-350 words, 3-4 short paragraphs"
+  language: "Write in English, even when the job posting is in another language."
+  extra_instructions: ""
+  # Your own past cover letters (text or Markdown), used as a model for tone and structure
+  example_letters:
+    - "context/example_letters/*.md"
+    - "context/example_letters/*.txt"
+  latex: false                   # true: also write each letter as .tex for Overleaf
+
+data_dir: "data"
+companies_file: "companies.yaml"
+
+tracker:
+  language: "en"                 # en | it
+  format: "xlsx"                 # or csv

@@ -1,0 +1,4121 @@
+# Generated from the 'Internship Target Companies' sheet (503 companies).
+# Add or fix `url:` for any company; `python -m autoapplier resolve` fills in what it can find.
+- name: Baxter
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Medtech & devices
+  why: Italian HQ in Rome.
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+  url: https://baxter.wd1.myworkdayjobs.com/baxter
+  alt_urls:
+  - https://jobs.baxter.com/en/search-jobs
+  url_source: careers domain verified; Workday board from knowledge
+- name: Johnson & Johnson MedTech
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Medtech & devices
+  why: Site in Pomezia (Rome area).
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+  url: https://jj.wd5.myworkdayjobs.com/JJ
+  alt_urls:
+  - https://www.careers.jnj.com/en/jobs/?search=stage
+  url_source: careers.jnj.com verified (Latina/Milan stage postings seen); Workday from knowledge
+- name: Stryker
+  url: https://stryker.wd1.myworkdayjobs.com/StrykerCareers
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Medtech & devices
+  why: 'Seen open: Software for AI in Robotic-Assisted Surgery intern (Freiburg, spring 2027). Rome office.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Engineering Ingegneria Informatica
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Health IT & digital health
+  why: Rome-based IT group with a large healthcare software division.
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+  website: https://www.eng.it
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: AbbVie
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Rome HQ and Campoverde (Latina) plant.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://careers.smartrecruiters.com/AbbVie
+  alt_urls:
+  - https://careers.abbvie.com/en/jobs
+  url_source: verified
+- name: Angelini Pharma
+  url: https://careers.angelinipharma.com/search/
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Rome HQ; good target for an unsolicited application or thesis in industry.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Bristol Myers Squibb
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Rome HQ and Anagni plant.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS
+  alt_urls:
+  - https://bms.jibeapply.com/jobs?keywords=intern
+  url_source: Workday host verified; site name auto-discovered if wrong
+- name: Johnson & Johnson Innovative Medicine
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Manufacturing site in Latina (Lazio).
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://jj.wd5.myworkdayjobs.com/JJ
+  alt_urls:
+  - https://www.careers.jnj.com/en/jobs/?search=stage
+  url_source: same J&J board as MedTech
+- name: Merck KGaA (Merck Serono)
+  url: https://careers.merckgroup.com/global/en/search-results?keywords=intern
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: 'Rome HQ. Seen open: Reporting Automation (agentic AI) and ADC Modeling interns in Switzerland.'
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+- name: MSD (Merck & Co.)
+  url: https://msd.wd5.myworkdayjobs.com/SearchJobs
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Pfizer
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://pfizer.wd1.myworkdayjobs.com/PfizerCareers
+  alt_urls:
+  - https://www.pfizer.com/about/careers/search-results?keywords=intern
+  url_source: search page verified; Workday from knowledge
+- name: Sanofi
+  url: https://jobs.sanofi.com/en/search-jobs
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: 'Seen open: Data & AI Engineer intern (Lyon, agentic AI); Quality System intern Anagni (near Rome).'
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: Takeda
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+  url: https://takeda.wd3.myworkdayjobs.com/External
+  alt_urls:
+  - https://jobs.takeda.com/search-jobs
+  url_source: jobs.takeda.com verified; Workday from knowledge
+- name: IRBM
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Drug-discovery research in Pomezia (Rome area).
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+  website: https://www.irbm.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Thermo Fisher Scientific
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Diagnostics & life-science tools
+  why: Sites in Ferentino (Lazio) and Monza.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+  url: https://jobs.thermofisher.com/global/en/search-results
+  alt_urls:
+  - https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers
+  url_source: verified (Phenom)
+- name: Almawave
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: 'Rome AI / NLP company: strong match for your NLP work.'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+  url: https://www.almawave.com/join-us/
+  url_source: verified page; few listings, most roles go to LinkedIn
+- name: Amazon
+  url: https://www.amazon.jobs/en/search?base_query=intern&country=ITA
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: 'Seen open: Process Improvement intern (Rome), Operations internships in Lazio, BI intern (Milan).'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: IBM
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+  url: https://www.ibm.com/careers/search?q=intern&field_keyword_05[0]=Italy
+  url_source: known page; JavaScript-heavy, may return few jobs
+- name: Translated
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: 'Rome AI / NLP company: strong match for your NLP work.'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+  website: https://translated.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Fondazione Policlinico Gemelli (Gemelli Generator)
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Rome research hospital with a real-world-data and AI lab.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: Accenture
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Life sciences + data & AI practices; office in Rome.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Ireland
+  url: https://accenture.wd103.myworkdayjobs.com/AccentureCareers
+  alt_urls:
+  - https://www.accenture.com/it-it/careers/jobsearch?jk=stage
+  url_source: from knowledge
+- name: Reply
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Has a healthcare and data/AI practice; office in Rome.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Italy
+  website: https://www.reply.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Abbott
+  url: https://abbott.wd5.myworkdayjobs.com/abbottcareers
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Seen open: Operations & Supply Chain intern (Basel).'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Boston Scientific
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+  url: https://bostonscientific.eightfold.ai/careers?query=intern
+  alt_urls:
+  - https://jobs.bostonscientific.com/search-jobs
+  url_source: from knowledge
+- name: Brainlab
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+  url: https://careers.smartrecruiters.com/Brainlab
+  alt_urls:
+  - https://www.brainlab.com/career/
+  url_source: from knowledge
+- name: Elekta
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Sweden
+  url: https://elekta.wd3.myworkdayjobs.com/Elekta_Careers
+  alt_urls:
+  - https://careers.elekta.com/
+  url_source: corrected by the crawler (Nov 2026 run)
+- name: Empatica
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Wearables for physiological monitoring: very close to your multimodal stress-detection thesis.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+  url: https://apply.workable.com/empatica/
+  url_source: found by resolve (Nov 2026 run)
+- name: Esaote
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: Italian imaging (ultrasound, MRI) company, Genoa.
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: GE HealthCare
+  url: https://careers.gehealthcare.com/global/en/search-results?keywords=intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Seen open: Clinical Application Intern (Milan/remote Turin); deep-learning imaging stages in Buc (Paris).'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Intuitive Surgical
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+  url: https://careers.smartrecruiters.com/IntuitiveSurgical
+  alt_urls:
+  - https://careers.smartrecruiters.com/Intuitive
+  url_source: 'guess: careers.intuitive.com job ids look like SmartRecruiters; Workday and the site itself failed'
+- name: LivaNova
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United Kingdom
+  website: https://www.livanova.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Medical Microinstruments (MMI)
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: Italian robotic-surgery company (Pisa).
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Medtronic
+  url: https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Ireland
+- name: Movendo Technology
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Philips
+  url: https://philips.wd3.myworkdayjobs.com/jobs-and-careers
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Seen open: Strategic Solution Architect Intern (Genoa); clinical specialist stages in Suresnes.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Netherlands
+- name: Siemens Healthineers
+  url: https://careers.siemens-healthineers.com/global/en/search-results?keywords=intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Advice Pharma
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: Milan company building clinical-trial and medical software.
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Agfa HealthCare
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Belgium
+- name: Dedalus
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: Europe's largest healthcare software vendor, Italian HQ.
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Exprivia
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: GPI Group
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+  url: https://gpi.jobs.personio.de
+  url_source: found by resolve (Nov 2026 run), check it is the right company
+- name: InterSystems
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: Health data platform (HealthShare/IRIS); Milan office.
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+  url: https://boards.greenhouse.io/intersystems
+  url_source: found by resolve (Nov 2026 run)
+- name: Amgen
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://amgen.wd1.myworkdayjobs.com/Careers
+  alt_urls:
+  - https://careers.amgen.com/en/search-results
+  url_source: from knowledge
+- name: AstraZeneca
+  url: https://astrazeneca.wd3.myworkdayjobs.com/Careers
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United Kingdom
+- name: Bayer
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+  url: https://bayer.wd3.myworkdayjobs.com/Bayer
+  alt_urls:
+  - https://talent.bayer.com/careers?query=intern
+  url_source: from knowledge
+- name: Boehringer Ingelheim
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+  url: https://jobs.boehringer-ingelheim.com/search/?q=intern
+  url_source: jobs.boehringer-ingelheim.com job pages seen in search results (Nov 2026)
+- name: Chiesi Farmaceutici
+  url: https://careers.chiesi.com/search/?q=intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Cosmo Pharmaceuticals
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Ireland
+- name: Dompé farmaceutici
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Eli Lilly
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+  url: https://lilly.wd5.myworkdayjobs.com/LLY
+  alt_urls:
+  - https://careers.lilly.com/us/en/search-results
+  url_source: from knowledge
+- name: GSK
+  url: https://jobs.gsk.com/gb/en/search-results?keywords=internship
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: 'Seen open: Digital Solutions & Automation intern (Parma), Lab Systems & Automation (Siena).'
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United Kingdom
+- name: Menarini Group
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Novartis
+  url: https://novartis.wd3.myworkdayjobs.com/Novartis_Careers
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Novo Nordisk
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Denmark
+  url: https://careers.novonordisk.com/search/?q=intern
+  url_source: from knowledge (SuccessFactors)
+- name: Recordati
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Roche
+  url: https://careers.roche.com/global/en/search-results?keywords=intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: 'Seen open: AI Metadata Augmentation (Kaiseraugst), Digital & OE Support (Basel), Device Engineering Intern (Basel).'
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Evotec
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Germany
+- name: Philogen
+  url: https://www.philogen.com/careers/
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: 'Seen open: Data & AI Intern (Milan) with RAG / agentic AI.'
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Bracco Imaging
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Italian contrast-imaging leader investing in AI for imaging.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: DiaSorin
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: IQVIA
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Healthcare data and clinical research; data-science internships common.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+  url: https://iqvia.wd1.myworkdayjobs.com/IQVIA
+  alt_urls:
+  - https://jobs.iqvia.com/en/search-jobs
+  url_source: from knowledge
+- name: Amazon Web Services (AWS)
+  url: https://www.amazon.jobs/en/search?base_query=solutions%20architect%20intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: 'Seen open: Associate Solutions Architect internship 2027 (Madrid, Munich, Paris, London).'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Dassault Systèmes (BIOVIA, Medidata)
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: France
+  url: https://www.3ds.com/careers/jobs?keywords=intern
+  url_source: from knowledge
+- name: expert.ai
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Google
+  url: https://www.google.com/about/careers/applications/jobs/results?target_level=INTERN_AND_APPRENTICE&location=Europe
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: 'Seen: Data Scientist Product MS Intern (Zurich, deadline 13 Nov 2026).'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Microsoft
+  url: https://apply.careers.microsoft.com/careers?query=intern
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: 'Seen open: Copilot & AI Solution Engineer intern (Brussels), Cloud Solution Architecture interns.'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Fondazione Bruno Kessler
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+  url: https://jobs.fbk.eu/
+  url_source: from knowledge
+- name: Human Technopole
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+  website: https://humantechnopole.it
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Humanitas
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: IRCCS Ospedale San Raffaele
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: Istituto Italiano di Tecnologia (IIT)
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+  website: https://www.iit.it
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Alira Health
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare and life-sciences consulting (Milan, Basel).
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Switzerland
+- name: Aqemia
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: France
+- name: Ardigen
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: Poland
+- name: Bioptimus
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: France
+- name: Cradle
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: Netherlands
+- name: Exscientia (Recursion)
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+  url: https://boards.greenhouse.io/recursionpharmaceuticals
+  url_source: from knowledge
+- name: Iktos
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: France
+- name: InstaDeep
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+  website: https://www.instadeep.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Isomorphic Labs
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+  url: https://boards.greenhouse.io/isomorphiclabs
+  url_source: from knowledge
+- name: Owkin
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: France
+  url: https://jobs.ashbyhq.com/owkin
+  url_source: Ashby, per a job-tracking site (Nov 2026)
+- name: Relation Therapeutics
+  fit: A
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: BioSerenity
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: Wearable EEG/ECG with AI analysis.
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: France
+- name: CMR Surgical
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United Kingdom
+- name: Corsano Health
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Netherlands
+- name: Distalmotion
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Idoven
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'AI for ECG analysis: biomedical signals + deep learning.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Spain
+- name: Implicity
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Remote cardiac monitoring with AI: matches your cardiovascular project.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: France
+  url: https://careers.smartrecruiters.com/implicity
+  url_source: found by resolve (Nov 2026 run)
+- name: Neuroelectrics
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'EEG and brain-stimulation devices: biomedical signals.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Spain
+  url: https://neuroelectrics.jobs.personio.de
+  url_source: found by resolve (Nov 2026 run)
+- name: Withings
+  fit: A
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: France
+  website: https://www.withings.com
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Ada Health
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+  url: https://boards.greenhouse.io/adahealth
+  url_source: found by resolve (Nov 2026 run)
+- name: Aiforia
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Finland
+- name: Brainomix
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: contextflow
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Austria
+- name: Corti
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: AI for clinical conversations (speech/NLP).
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Denmark
+  url: https://jobs.ashbyhq.com/corti
+  url_source: found by resolve (Nov 2026 run)
+- name: DeepHealth (RadNet)
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Netherlands
+  url: https://deephealth.recruitee.com
+  url_source: found by resolve (Nov 2026 run)
+- name: Gleamer
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: icometrix
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Belgium
+- name: Infermedica
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Poland
+- name: Kheiron Medical Technologies
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Lifen
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+  url: https://jobs.ashbyhq.com/lifen
+  url_source: found by resolve (Nov 2026 run)
+- name: Mindpeak
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+  url: https://jobs.ashbyhq.com/mindpeak
+  url_source: found by resolve (Nov 2026 run)
+- name: Nabla
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: AI medical scribe (NLP / LLMs).
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+  url: https://jobs.ashbyhq.com/nabla
+  url_source: found by resolve (Nov 2026 run)
+- name: Optellum
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Pacmed
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Netherlands
+  url: https://pacmed.recruitee.com
+  url_source: found by resolve (Nov 2026 run)
+- name: Quibim
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Spain
+  url: https://quibim.jobs.personio.de
+  url_source: found by resolve (Nov 2026 run)
+- name: Sectra
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Sweden
+- name: Sword Health
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: Portugal (Porto/Lisbon) AI digital physiotherapy; you are in Lisbon now.
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Portugal
+  url: https://jobs.lever.co/swordhealth
+  url_source: from knowledge
+- name: Tandem Health
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: AI medical scribe (NLP / LLMs).
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Sweden
+  url: https://jobs.ashbyhq.com/tandem-health
+  url_source: found by resolve (Nov 2026 run)
+- name: Tucuvi
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Spain
+- name: Ultromics
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Vara
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Veeva Systems
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+  url: https://jobs.lever.co/veeva
+  url_source: from knowledge
+- name: Visiopharm
+  fit: A
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Denmark
+- name: BioNTech
+  fit: A
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+  url: https://jobs.biontech.com/
+  url_source: from knowledge
+- name: Oxford Nanopore Technologies
+  fit: A
+  italy_presence: Abroad only
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United Kingdom
+  url: https://nanoporetech.com/about/careers
+  url_source: from knowledge
+- name: SOPHiA GENETICS
+  fit: A
+  italy_presence: Abroad only
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Switzerland
+- name: Google DeepMind
+  fit: A
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United Kingdom
+  url: https://job-boards.greenhouse.io/deepmind
+  url_source: 'verified: DeepMind board on job-boards.greenhouse.io (read from the page; its JSON API is off)'
+- name: NVIDIA
+  url: https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite
+  fit: A
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: 'Seen open: Image & Data Processing Libraries intern (Warsaw), GenAI Algorithms intern (Zurich).'
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Champalimaud Foundation
+  fit: A
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Lisbon research foundation with neuroscience and digital-health research.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Portugal
+  url: https://fchampalimaud.org/careers
+  url_source: from knowledge
+- name: European Medicines Agency (EMA)
+  fit: A
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Paid traineeship programme in Amsterdam; regulatory + data.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Netherlands
+  website: https://www.ema.europa.eu
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: Fraunhofer Portugal AICOS
+  fit: A
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Porto institute focused on AI for health and wearables.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Portugal
+  website: https://www.fraunhofer.pt
+  website_source: careers link failed in the Nov 2026 run; resolve starts from the homepage
+- name: ZS Associates
+  fit: A
+  italy_presence: Abroad only
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+  url: https://jobs.zs.com/
+  url_source: from knowledge
+- name: Almaviva
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Alfasigma
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Plant in Pomezia (Rome area).
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: ReiThera
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Rome-based biotech (Castel Romano).
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Takis Biotech
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Rome-based biotech (Castel Romano).
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: GenomeUp
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: Catalent
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: CRO, CDMO & pharma services
+  why: Manufacturing site in Anagni (Lazio).
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: Ericsson
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: Italian HQ in Rome.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Sweden
+- name: CNR (Consiglio Nazionale delle Ricerche)
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: EMBL Rome
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Germany
+- name: Istituto Superiore di Sanità
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: Ospedale Pediatrico Bambino Gesù
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: Bip (Business Integration Partners)
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Italy
+- name: Boston Consulting Group
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Capgemini
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: France
+- name: Deloitte
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United Kingdom
+- name: EY
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United Kingdom
+- name: KPMG
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Netherlands
+- name: McKinsey & Company
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: NTT DATA
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Japan
+- name: PwC
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United Kingdom
+- name: Leonardo
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Industrial automation & engineering
+  why: Rome HQ; large engineering internship programme.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: Enel
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Eni
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Procter & Gamble
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Rome office; data-engineering internships seen in 2026.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: United States
+- name: Sogei
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Rome public IT company running health data systems (e.g. Tessera Sanitaria).
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Ambu
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Denmark
+- name: B. Braun
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: BD (Becton Dickinson)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Biotronik
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Canon Medical Systems
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Japan
+- name: Carl Zeiss Meditec
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Demant
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Denmark
+- name: Dräger
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Edwards Lifesciences
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Fresenius Kabi
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Fresenius Medical Care
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Fujifilm Healthcare
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Japan
+- name: Getinge
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Sweden
+- name: Karl Storz
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: MED-EL
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Austria
+- name: Medacta
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: MicroPort CRM
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: China
+- name: Mindray
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: China
+- name: Olympus
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Japan
+- name: Ottobock
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Smith+Nephew
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United Kingdom
+- name: SOL Group (Vivisol)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Sonova
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Tech4care
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Terumo
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Japan
+- name: Zimmer Biomet
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: CompuGroup Medical
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Docplanner (MioDottore)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Poland
+- name: Doctolib
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: Gruppo San Donato
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Healthware Group
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Kelyon
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Lutech
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: argenx
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Netherlands
+- name: Astellas Pharma
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: Biogen
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: CSL Behring
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Australia
+- name: Daiichi Sankyo
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: Eisai
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: Ferring Pharmaceuticals
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Gilead Sciences
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Grifols
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Spain
+- name: Guerbet
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: IBSA Institut Biochimique
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Ipsen
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: Italfarmaco
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Kedrion Biopharma
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Lundbeck
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Denmark
+- name: Moderna
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Organon
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Otsuka
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: Sandoz
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Servier
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: Teva
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Israel
+- name: UCB
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Belgium
+- name: Vertex Pharmaceuticals
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Viatris
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Zambon
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Genenta Science
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Agilent Technologies
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: bioMérieux
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: France
+- name: Bruker
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: Copan Diagnostics
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: Danaher (Beckman Coulter, Cepheid, Leica)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: Eurofins Scientific
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Luxembourg
+- name: Illumina
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: QIAGEN
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Netherlands
+- name: Revvity
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: Sartorius
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Germany
+- name: Synlab
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Germany
+- name: Tecan
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Switzerland
+- name: Tethis
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: Werfen
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Spain
+- name: Cromsource
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Italy
+- name: Fortrea
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: ICON plc
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Ireland
+- name: Medpace
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: OPIS
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Italy
+- name: Parexel
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: PharmaLex (Cencora)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Germany
+- name: Syneos Health
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: Apple
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Bending Spoons
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Cisco
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: iGenius
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Meta
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Oracle (incl. Oracle Health)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Salesforce
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: SAP
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Germany
+- name: STMicroelectronics
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Switzerland
+- name: European Commission JRC
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Belgium
+- name: Istituto Europeo di Oncologia (IEO)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Italy
+- name: Akkodis
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Switzerland
+- name: Alten
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: France
+- name: Avanade
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Capgemini Engineering
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: France
+- name: ABB
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Switzerland
+- name: Bosch
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: Comau
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: IMA Group
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: Körber Pharma
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: Marchesini Group
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: Siemens
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: ZEISS Group
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: Basecamp Research
+  fit: B
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: BenevolentAI
+  fit: B
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: Healx
+  fit: B
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: LabGenius
+  fit: B
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: Latent Labs
+  fit: B
+  italy_presence: Abroad only
+  sector: AI for drug discovery
+  why: 'AI-first drug discovery: strongest match for your deep learning, NLP/LLM (RAG, agents) and PyTorch skills.'
+  targets: ML / data science (biology, NLP & LLMs), research engineering
+  hq: United Kingdom
+- name: ANT Neuro
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Netherlands
+- name: Barco Healthcare
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Belgium
+- name: Bitbrain
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Spain
+- name: Brain Products
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Germany
+- name: Dexcom
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: g.tec medical engineering
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Austria
+- name: Hamilton Medical
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Hocoma (DIH)
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Moon Surgical
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: France
+- name: ResMed
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Ypsomed
+  fit: B
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Accurx
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Avelios Medical
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Brainreader
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Denmark
+- name: Castor
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Netherlands
+- name: Cerebriu
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Denmark
+- name: Clario
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+- name: Climedo
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Critical Software
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Portugal
+- name: Epic Systems
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+- name: Floy
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Huma
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Incepto
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: Kaia Health
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Knok Healthcare
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Portugal
+- name: Medicus AI
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Austria
+- name: Nexus AG
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Oviva
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Switzerland
+- name: Signant Health
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+- name: Skin Analytics
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United Kingdom
+- name: Smart Reporting
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Therapixel
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: Thryve
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Germany
+- name: Viedoc
+  fit: B
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Sweden
+- name: Regeneron
+  fit: B
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Genmab
+  fit: B
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Denmark
+- name: Idorsia
+  fit: B
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: Owlstone Medical
+  fit: B
+  italy_presence: Abroad only
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United Kingdom
+- name: Charles River Laboratories
+  fit: B
+  italy_presence: Abroad only
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: Hovione
+  fit: B
+  italy_presence: Abroad only
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Portugal
+- name: Lonza
+  fit: B
+  italy_presence: Abroad only
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Switzerland
+- name: Databricks
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: DeepL
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Germany
+- name: Hugging Face
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Mistral AI
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: France
+- name: Palantir
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Unbabel
+  fit: B
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Portugal
+- name: Barcelona Supercomputing Center
+  fit: B
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Spain
+- name: CERN
+  fit: B
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Switzerland
+- name: Fraunhofer-Gesellschaft
+  fit: B
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Germany
+- name: INESC TEC
+  fit: B
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: Portugal
+- name: Wellcome Sanger Institute
+  fit: B
+  italy_presence: Abroad only
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: United Kingdom
+- name: Faculty AI
+  fit: B
+  italy_presence: Abroad only
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United Kingdom
+- name: Bruno Farmaceutici
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Aenova Group
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Germany
+- name: CordenPharma
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Germany
+- name: Maticmind
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Tinexta
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: ESA ESRIN
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Research institutes & hospitals
+  why: Research internships or traineeships in AI for health; good for thesis-linked placements.
+  targets: Research internship / traineeship in AI for health and biomedical data
+  hq: France
+- name: Bain & Company
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Telespazio
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: Thales Alenia Space
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: France
+- name: Cassa Depositi e Prestiti
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Ferrovie dello Stato
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: PagoPA
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Poste Italiane
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Terna
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: TIM
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Air Liquide Healthcare
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: France
+- name: Amplifon
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Ascensia Diabetes Care
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Coloplast
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Denmark
+- name: Dentsply Sirona
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: GN Hearing
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Denmark
+- name: Hologic
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Mectron
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Mölnlycke
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Sweden
+- name: Nihon Kohden
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Japan
+- name: Straumann
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Tecnobody
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Wearable Robotics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Italy
+- name: Serenis
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Unobravo
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Italy
+- name: Abiogen Pharma
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Aboca
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Almirall
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Spain
+- name: Bausch + Lomb
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United States
+- name: Biocodex
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: Biofarma Group
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: CSL Vifor
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Fidia Farmaceutici
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Galderma
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Gedeon Richter
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Hungary
+- name: Grünenthal
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+- name: Haleon
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United Kingdom
+- name: Jazz Pharmaceuticals
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Ireland
+- name: Kyowa Kirin
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: LEO Pharma
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Denmark
+- name: medac
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+- name: Mediolanum Farmaceutici
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Molteni Farmaceutici
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Mundipharma
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: United Kingdom
+- name: Neopharmed Gentili
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Octapharma
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: PharmaNutra
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Italy
+- name: Pierre Fabre
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: France
+- name: Santen
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: Shionogi
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Japan
+- name: STADA (EG)
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+- name: Zentiva
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Czech Republic
+- name: AAVantgarde Bio
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Anemocyte
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Enthera
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: EryDel
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Newron Pharmaceuticals
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Rottapharm Biotech
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Italy
+- name: Alifax
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: Cerba HealthCare (Lifebrain)
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: France
+- name: Diatech Pharmacogenetics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: EliTechGroup
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: France
+- name: Eppendorf
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Germany
+- name: Euroclone
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Italy
+- name: Hamamatsu Photonics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Japan
+- name: Mettler-Toledo
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Switzerland
+- name: Randox Laboratories
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United Kingdom
+- name: Sysmex
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Japan
+- name: Unilabs
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: Switzerland
+- name: Waters
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Diagnostics and lab tools need data analysis, automation and application specialists with a biomedical background.
+  targets: Bioinformatics & data, lab automation, product/application specialist
+  hq: United States
+- name: Cencora
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: Delpharm
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: France
+- name: Fareva
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: France
+- name: Labcorp
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: United States
+- name: Olon
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Italy
+- name: PSI CRO
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Switzerland
+- name: Recipharm
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Sweden
+- name: Aruba
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Docebo
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Canada
+- name: Fastweb
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Huawei
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: China
+- name: Infineon
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Germany
+- name: Mia-Platform
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Musixmatch
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: Nokia
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Finland
+- name: NXP Semiconductors
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Netherlands
+- name: Red Hat
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Samsung Electronics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: South Korea
+- name: Satispay
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Italy
+- name: ServiceNow
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Snowflake
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Vodafone
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United Kingdom
+- name: Arthur D. Little
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Belgium
+- name: Cognizant
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: DXC Technology
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Eviden (Atos)
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: France
+- name: Kearney
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Kyndryl
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Oliver Wyman
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United States
+- name: Roland Berger
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Germany
+- name: Simon-Kucher
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Germany
+- name: Sopra Steria
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: France
+- name: Spindox
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Italy
+- name: Tata Consultancy Services
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: India
+- name: Teoresi
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: Italy
+- name: Datalogic
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Italy
+- name: Emerson
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: United States
+- name: Festo
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: GEA Group
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: Honeywell
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: United States
+- name: KUKA
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: Germany
+- name: Rockwell Automation
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: United States
+- name: Schneider Electric
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Industrial automation & engineering
+  why: Automation and digital-manufacturing internships, including pharma machinery and robotics.
+  targets: Digital manufacturing, automation & robotics, data analytics
+  hq: France
+- name: A2A
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: EssilorLuxottica
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: France
+- name: Generali
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: Intesa Sanpaolo
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: L'Oréal
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: France
+- name: Nestlé
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Switzerland
+- name: Snam
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: UniCredit
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Large corporates (data & AI teams)
+  why: Large employers with data & AI teams and structured internship programmes.
+  targets: Data & AI analytics, digital transformation, process improvement
+  hq: Italy
+- name: DHL Group
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Logistics & operations
+  why: Operations and process-improvement internships using data, similar to Amazon operations roles.
+  targets: Operations / process improvement, BI & data analytics
+  hq: Germany
+- name: FedEx
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Logistics & operations
+  why: Operations and process-improvement internships using data, similar to Amazon operations roles.
+  targets: Operations / process improvement, BI & data analytics
+  hq: United States
+- name: Kuehne+Nagel
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Logistics & operations
+  why: Operations and process-improvement internships using data, similar to Amazon operations roles.
+  targets: Operations / process improvement, BI & data analytics
+  hq: Switzerland
+- name: UPS
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Logistics & operations
+  why: Operations and process-improvement internships using data, similar to Amazon operations roles.
+  targets: Operations / process improvement, BI & data analytics
+  hq: United States
+- name: Align Technology
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Cochlear
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Australia
+- name: Embla Medical (Össur)
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Iceland
+- name: Insulet
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Masimo
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: United States
+- name: Schiller
+  fit: C
+  italy_presence: Abroad only
+  sector: Medtech & devices
+  why: 'Medical devices are core biomedical engineering: clinical application, imaging/signal R&D and MDR regulatory roles
+    match your degree.'
+  targets: Clinical application specialist, R&D signal/image processing & AI, regulatory affairs (MDR), field/service engineering
+  hq: Switzerland
+- name: Alan
+  fit: C
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: Ennov
+  fit: C
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: France
+- name: Kry / Livi
+  fit: C
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: Sweden
+- name: Teladoc Health
+  fit: C
+  italy_presence: Abroad only
+  sector: Health IT & digital health
+  why: 'Healthcare software and AI products: your Medical Informatics, NLP and clinical-workflow knowledge apply directly.'
+  targets: Implementation / clinical application, data & AI engineering, product, solution architecture
+  hq: United States
+- name: Bial
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Portugal
+- name: Bluepharma
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Portugal
+- name: CureVac
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Germany
+- name: Debiopharm
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Esteve
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Spain
+- name: Ferrer
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Spain
+- name: Helsinn
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Switzerland
+- name: Tecnimede
+  fit: C
+  italy_presence: Abroad only
+  sector: Pharma
+  why: Pharma with growing digital, AI and manufacturing-data teams; your ML, signal processing and GMP/regulatory coursework
+    fit data & MSAT internships.
+  targets: Digital & data science, MSAT / manufacturing analytics, data integrity & quality, regulatory, medical affairs digital
+  hq: Portugal
+- name: AC Immune
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: ADC Therapeutics
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: Ascendis Pharma
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Denmark
+- name: Autolus
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: Barinthus Bio
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: Basilea Pharmaceutica
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: Bavarian Nordic
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Denmark
+- name: Bicycle Therapeutics
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: Biognosys
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: Cellectis
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: France
+- name: Galapagos
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Belgium
+- name: Hookipa Pharma
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Austria
+- name: Immatics
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Germany
+- name: Immunocore
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: Innate Pharma
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: France
+- name: Merus
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Netherlands
+- name: Molecular Partners
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Switzerland
+- name: Nanobiotix
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: France
+- name: Oryzon Genomics
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Spain
+- name: Oxford Biomedica
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: PharmaMar
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Spain
+- name: Pharming
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Netherlands
+- name: Silence Therapeutics
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: United Kingdom
+- name: uniQure
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Netherlands
+- name: Valneva
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: France
+- name: Zealand Pharma
+  fit: C
+  italy_presence: Abroad only
+  sector: Biotech
+  why: Biotech R&D where Python, statistics and ML support research and process-development data.
+  targets: Computational biology & data, process-development analytics, R&D digital
+  hq: Denmark
+- name: Bachem
+  fit: C
+  italy_presence: Abroad only
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Switzerland
+- name: Siegfried
+  fit: C
+  italy_presence: Abroad only
+  sector: CRO, CDMO & pharma services
+  why: Clinical research and manufacturing services with data, trial-technology and analytics roles.
+  targets: Clinical data management, biostatistics & programming, trial technology, manufacturing analytics
+  hq: Switzerland
+- name: Adyen
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Netherlands
+- name: Aleph Alpha
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Germany
+- name: AMD
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Arm
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United Kingdom
+- name: ASML
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Netherlands
+- name: Bloomberg
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Booking.com
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Netherlands
+- name: Feedzai
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Portugal
+- name: Intel
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: OutSystems
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Portugal
+- name: Qualcomm
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Spotify
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Sweden
+- name: Synthesia
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United Kingdom
+- name: Talkdesk
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Portugal
+- name: Workday
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: United States
+- name: Zalando
+  fit: C
+  italy_presence: Abroad only
+  sector: Big tech, AI & software
+  why: High-end tech internships in data science, ML, BI and cloud/AI architecture, like the Amazon roles you are targeting.
+  targets: Data science, ML / software engineering, business intelligence, cloud & AI solutions architect
+  hq: Germany
+- name: L.E.K. Consulting
+  fit: C
+  italy_presence: Abroad only
+  sector: Consulting & IT services
+  why: Healthcare / life-sciences and data & AI practices hire engineers for analytics and digital-transformation internships.
+  targets: Life-sciences / healthcare digital & analytics consulting, data & AI
+  hq: United Kingdom
+- name: CellPly
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: AI-based cell analysis platform (VivaCyte) for cell and gene therapies; raised €7.15M in May 2026.
+  hq: Italy
+  city: Bologna
+  website: https://www.cellply.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+  url: https://apply.workable.com/cellply/
+  url_source: found by resolve (Nov 2026 run)
+- name: Allelica
+  fit: A
+  italy_presence: Rome / Lazio site
+  sector: AI for drug discovery
+  why: 'Genomic risk prediction with polygenic risk scores: genomics + algorithms.'
+  hq: Italy
+  city: Rome
+  website: https://www.allelica.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: GenoGra
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: AI for drug discovery
+  why: Graph-based genome analysis platform on the cloud for bioinformaticians in pharma, biotech and hospitals.
+  hq: Italy
+  city: Milan
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: DeepTrace Technologies
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: First spin-off of IUSS Pavia (2020).
+  hq: Italy
+  city: Pavia
+  website: https://www.deeptracetech.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Wise
+  fit: A
+  italy_presence: Italy (outside Lazio)
+  sector: Medtech & devices
+  why: Implantable electrodes nearing market; €6.5M from Principia, Atlante, HTGF and others.
+  hq: Italy
+  city: Milan
+  website: https://www.wiseneuro.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Algorithmiq
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: AI for drug discovery
+  why: Quantum chemistry and AI for life sciences; Milan office.
+  hq: Italy
+  city: Milan
+  website: https://www.algorithmiq.fi
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Sibylla Biotech
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: AI for drug discovery
+  why: Computational drug discovery on protein folding.
+  hq: Italy
+  city: Trento/Verona
+  website: https://www.sibyllabiotech.it
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Sense4Med
+  fit: B
+  italy_presence: Rome / Lazio site
+  sector: Medtech & devices
+  why: 'Tor Vergata spin-off: biosensors and a point-of-care device for cystic fibrosis diagnosis.'
+  hq: Italy
+  city: Rome
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Math Biology
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Health IT & digital health
+  why: AI-powered non-invasive platform for deep metabolic screening.
+  hq: Italy
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Silicon Biosystems (Menarini)
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Lab-on-a-chip technology for miniaturised cell testing; owned by Menarini.
+  hq: Italy
+  city: Bologna
+  website: https://www.siliconbiosystems.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: React4life
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Organ-on-chip / in-vitro models (bioengineering).
+  hq: Italy
+  city: Genoa
+  website: https://www.react4life.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: BMR Genomics
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: University of Padua spin-off for DNA analysis and genomics services.
+  hq: Italy
+  city: Padua
+  website: https://www.bmr-genomics.it
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Dante Labs
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Human genome analysis; EY 2019 startup of the year.
+  hq: Italy
+  city: L'Aquila
+  website: https://www.dantelabs.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Metis Precision Medicine
+  fit: B
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Precision-medicine biotech backed by Club degli Investitori and IAB.
+  hq: Italy
+  city: Turin
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Epitome Therapeutics
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: EMBL Rome spin-off developing CADENCE epigenome editing; raised €4M (Jul 2026).
+  hq: Italy
+  city: Rome
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Nouscom
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Clinical-stage cancer immunotherapy; HQ Basel, research in Rome; Series D Oct 2026.
+  hq: Switzerland
+  city: Basel / Rome research
+  website: https://www.nouscom.com
+  website_source: 'from knowledge: check'
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Iliontech
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Sapienza / Tor Vergata antibacterial start-up; won Startcup Lazio 2026.
+  hq: Italy
+  city: Rome
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Genechron
+  fit: C
+  italy_presence: Rome / Lazio site
+  sector: Biotech
+  why: Biotech start-up born at ENEA Casaccia.
+  hq: Italy
+  city: Rome (ENEA Casaccia)
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Aptadir Therapeutics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: RNA-inhibitor therapeutics for genetic disorders; €40M seed (Sep 2026).
+  hq: Italy
+  city: Milan
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: NanoPhoria Bioscience
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: 'CNR spin-off: nanomaterials + precision cardiology; €83.5M Series A.'
+  hq: Italy
+  city: Milan
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Kither Biotech
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Series B therapeutics biotech.
+  hq: Italy
+  city: Turin
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Resalis Therapeutics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Anti-miR compounds for liver, metabolic and cancer diseases.
+  hq: Italy
+  city: Turin
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Alia Therapeutics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Targeted gene editing, founded 2018.
+  hq: Italy
+  city: Trento
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Biogenera
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: DNA-based medicines; crowdfunding and planned Euronext listing.
+  hq: Italy
+  city: Bologna
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Arsenale Bioyards
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: End-to-end bio-manufacturing platform, founded 2023.
+  hq: Italy
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Immagina Biotechnology
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Diagnostics & life-science tools
+  why: Tools for active ribosome capture linking gene expression and proteome.
+  hq: Italy
+  city: Trento
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Haptena Therapeutics
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: New oncology biotech; €3M seed (Dec 2025).
+  hq: Italy
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Altheia Science
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Life-science start-up founded by Alessandra Biffi.
+  hq: Italy
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis
+- name: Arterra Bioscience
+  fit: C
+  italy_presence: Italy (outside Lazio)
+  sector: Biotech
+  why: Biotech SME with research programmes at Padua and Milan universities.
+  hq: Italy
+  city: Naples
+  added: Italian biotech start-up search, Nov 2026
+  targets: Data / bioinformatics / R&D internship or thesis

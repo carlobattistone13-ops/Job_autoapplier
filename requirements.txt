@@ -1,0 +1,14 @@
+# Pure-Python packages only (no compiled .pyd/.dll files), so it installs on locked-down
+# Windows PCs too. Install with:   python -m pip install --no-deps -r requirements.txt
+--only-binary :all:
+./wheels/pyyaml-6.0.3-py3-none-any.whl
+requests>=2.31
+urllib3>=2
+idna
+certifi
+beautifulsoup4>=4.12
+soupsieve
+typing-extensions
+pypdf>=4.0
+openpyxl==3.1.5
+et-xmlfile==2.0.0
