@@ -175,6 +175,7 @@ run, most relevant first.
 | Command | What it does |
 |---|---|
 | `resume` | continue after the credit ran out: score what is waiting, letters, report |
+| `forget` | clear the memory of discarded postings (`--filters`, `--scores`, `--mine` for one kind) |
 | `list` / `list --new` | best matches in the terminal, with their ids (`--new`: only not seen yet) |
 | `seen` | mark all current best matches as seen (or `seen <id> ...`, `mark unseen <id>`) |
 | `applied` | the applications you have recorded |
@@ -183,6 +184,24 @@ run, most relevant first.
 | `stats` | counts per stage and per company |
 | `letters --redo` / `match --rescore` | rewrite letters / scores after changing settings or model |
 | `profiles` | list profiles |
+
+### Discarded postings are remembered
+
+Each run lists every company's board (that is how new postings are found), but postings discarded
+before are not opened, filtered or scored again, so they cost no time and no credit. A posting is
+remembered when it is:
+
+| Discarded because | Skipped again while |
+|---|---|
+| the free filters rejected it | the filters in `config.yaml` are unchanged (change them and those postings are checked again) |
+| the model scored it below `min_score` | `min_score` is still above its score |
+| you marked it *Not interested* or *Rejected* | always (set it back to *New* to undo) |
+
+It is recognised by company and title (plus location for filtered ones), so a posting that the site
+takes down and republishes under a new id, or with "(m/f/d)" added, is still skipped: the crawl says
+how many (`12 new (3 of them discarded before)`). `stats` shows the memory's size; `forget` clears it,
+and `crawl: remember_discarded: false` in `config.yaml` turns it off. The first run after updating
+fills the memory from what earlier runs had already discarded.
 
 ## 6. Track your applications
 

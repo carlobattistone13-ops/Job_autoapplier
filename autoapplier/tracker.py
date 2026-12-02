@@ -191,6 +191,10 @@ def sync_in(db: DB, cfg: dict, quiet: bool = False) -> dict:
             if (cur["status"], cur["applied_on"], cur["notes"]) != (status, applied_on, notes):
                 extra = {"status_changed": now()} if cur["status"] != status else {}
                 db.set(uid, status=status, applied_on=applied_on, notes=notes, **extra)
+                if cur["status"] != status:
+                    from . import memory
+                    memory.setup(db)
+                    memory.on_status(db, uid, status)
                 stats["updated"] += 1
             if seen != bool(cur["seen_at"]):
                 db.set(uid, seen_at=now() if seen else None)

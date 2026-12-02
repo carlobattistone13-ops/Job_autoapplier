@@ -374,6 +374,9 @@ preferences:
 
 crawl:
   delay_seconds: 0.5
+  # Remember postings that were filtered out, scored below min_score or marked Not interested,
+  # and skip them when they come back, even under a new id. `forget` clears the memory.
+  remember_discarded: true
   # search_terms: words used by Workday/SmartRecruiters searches (default depends on level)
 
 llm:

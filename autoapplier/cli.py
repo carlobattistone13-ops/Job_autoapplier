@@ -9,7 +9,7 @@ from pathlib import Path
 
 import yaml
 
-from . import presets, report, sources, tracker
+from . import memory, presets, report, sources, tracker
 from .cv import load_cv
 from .db import DB, now
 from .http import Http
@@ -120,7 +120,12 @@ def get_db(cfg) -> DB:
     key = str(Path(cfg["data_dir"]) / "jobs.db")
     if key not in _DB:
         _DB[key] = DB(key)
+        memory.setup(_DB[key])
         tracker.sync_in(_DB[key], cfg)
+        if memory.enabled(cfg):
+            n = memory.backfill(_DB[key], cfg["preferences"])
+            if n:
+                print(f"Remembering {n} postings discarded by earlier runs: they won't be looked at again.")
     return _DB[key]
 
 
@@ -268,7 +273,8 @@ def cmd_crawl(cfg, args):
         for c in no_url:  # a removed/wrong link must not leave its old jobs in the report
             db.deactivate_missing(c["name"], set())
         db.commit()
-    total_new = 0
+    total_new = total_known = 0
+    remember = memory.enabled(cfg)
     boards: dict[str, str] = {}
     for c in companies:
         key = c["url"].rstrip("/").lower()
@@ -282,11 +288,17 @@ def cmd_crawl(cfg, args):
         candidates = [c["url"]] + list(c.get("alt_urls") or [])
         errors = []
         for i, u in enumerate(candidates):
-            seen, new = set(), 0
+            seen, new, known = set(), 0, 0
             try:
                 for job in sources.crawl_company(http, {**c, "url": u}, terms):
                     seen.add(job.uid)
-                    new += db.upsert(job)
+                    if db.upsert(job):
+                        new += 1
+                        why = remember and memory.lookup(db, job.company, job.title, job.location,
+                                                         cfg["preferences"])
+                        if why:  # republished under a new id: still discarded, never looked at again
+                            db.set(job.uid, prefilter=memory.REMEMBERED + why)
+                            known += 1
             except Exception as e:
                 errors.append(f"{u}: {e}")
                 log.debug("crawl failure", exc_info=True)
@@ -298,18 +310,28 @@ def cmd_crawl(cfg, args):
             closed = db.deactivate_missing(c["name"], seen)
             db.commit()
             via = "" if i == 0 else f"  (via {u})"
-            print(f"  {c['name']:<28} {len(seen):>5} jobs  {new:>4} new  {closed:>4} closed{via}")
-            total_new += new
+            skip = f"  ({known} of them discarded before)" if known else ""
+            print(f"  {c['name']:<28} {len(seen):>5} jobs  {new:>4} new  {closed:>4} closed{via}{skip}")
+            total_new += new - known
+            total_known += known
             break
         else:
             print(f"  {c['name']:<28} FAILED: {' | '.join(errors)[:300]}")
-    print(f"Crawl done: {total_new} new jobs.")
+    print(f"Crawl done: {total_new} new jobs." + (
+        f" {total_known} more were postings discarded before, republished: skipped." if total_known else ""))
 
 
 def cmd_match(cfg, args):
     db = get_db(cfg)
     prefs = cfg["preferences"]
     http = Http(delay=cfg["crawl"].get("delay_seconds", 0.5))
+    remember = memory.enabled(cfg)
+    if memory.filters_changed(db, prefs):
+        n = db.c.execute("UPDATE jobs SET prefilter=NULL WHERE score IS NULL AND prefilter IS NOT NULL "
+                         "AND prefilter<>'pass' AND (prefilter NOT LIKE ? OR prefilter LIKE ?)",
+                         (memory.REMEMBERED + "%", memory.REMEMBERED + "filtered%")).rowcount
+        if n:
+            print(f"Filters changed in config.yaml: checking {n} previously filtered jobs again.")
     where = "active=1" + ("" if args.rescore else " AND score IS NULL AND (prefilter IS NULL OR prefilter='pass')")
     rows = db.rows(where, order="first_seen DESC")
 
@@ -321,6 +343,8 @@ def cmd_match(cfg, args):
         db.set(job.uid, prefilter=verdict)
         if verdict == "pass":
             candidates.append(job)
+        elif remember:
+            memory.remember(db, job.company, job.title, job.location, "filter", verdict, prefs)
     db.commit()
     print(f"Prefilter: {len(candidates)} of {len(rows)} jobs pass title/location rules.")
 
@@ -352,6 +376,8 @@ def cmd_match(cfg, args):
         db.set(job.uid, prefilter=verdict)
         if verdict == "pass":
             ready.append(job)
+        elif remember:
+            memory.remember(db, job.company, job.title, job.location, "filter", verdict, prefs)
         if i % 25 == 0:
             db.commit()
             print(f"  fetched {i}/{len(candidates)} descriptions")
@@ -394,6 +420,9 @@ def cmd_match(cfg, args):
             for dup in groups[(j.company.lower(), j.title.strip().lower())]:
                 db.set(dup.uid, score=a["score"], recommendation=a.get("recommendation", ""),
                        analysis=json.dumps(a), scored_at=now())
+            if remember and a["score"] < cfg["preferences"].get("min_score", 70):
+                memory.remember(db, j.company, j.title, j.location, "score", a.get("summary", ""),
+                                score=a["score"])
             db.commit()  # every score is kept, even if the run stops later
             done += 1
             if a["score"] >= cfg["preferences"].get("min_score", 70):
@@ -551,6 +580,7 @@ def cmd_mark(cfg, args):
     for uid in args.uid:
         extra = {"applied_on": date.today().isoformat()} if args.status == "applied" else {}
         db.set(uid, status=args.status, status_changed=now(), **extra)
+        memory.on_status(db, uid, args.status)
     db.commit()
     print(f"Marked {len(args.uid)} job(s) as {args.status}.")
     save_tracker(cfg)
@@ -581,10 +611,22 @@ def cmd_stats(cfg, args):
     print(f"Waiting to score: {waiting(db)}  (python -m autoapplier resume)")
     print(f"Scored 75+:       {q('SELECT COUNT(*) FROM jobs WHERE active=1 AND score>=75')}")
     print(f"With letters:     {q('SELECT COUNT(*) FROM jobs WHERE letter_path IS NOT NULL')}")
+    m = memory.counts(db)
+    if m:
+        print(f"Remembered as discarded: {sum(m.values())} postings "
+              f"({m.get('filter', 0)} by the filters, {m.get('score', 0)} low score, "
+              f"{m.get('user', 0)} marked by you); `forget` clears them")
     print("\nPer company:")
     for r in db.c.execute("SELECT company, COUNT(*) n, SUM(score>=75) good FROM jobs "
                           "WHERE active=1 GROUP BY company ORDER BY n DESC"):
         print(f"  {r['company']:<28} {r['n']:>5} jobs  {r['good'] or 0:>3} strong matches")
+
+
+def cmd_forget(cfg, args):
+    kinds = [k for k, on in (("filter", args.filters), ("score", args.scores), ("user", args.mine)) if on] \
+        or ["filter", "score", "user"]
+    n = memory.forget(get_db(cfg), kinds)
+    print(f"Forgot {n} discarded postings ({', '.join(kinds)}). The next run looks at them again.")
 
 
 def cmd_init(cfg, args):
@@ -752,6 +794,12 @@ def main(argv=None):
     s.set_defaults(fn=cmd_companies_import)
 
     sub.add_parser("profiles", help="list profiles").set_defaults(fn=cmd_profiles, no_config=True)
+
+    s = sub.add_parser("forget", help="clear the memory of discarded postings (all, or some kinds)")
+    s.add_argument("--filters", action="store_true", help="only those dropped by the free filters")
+    s.add_argument("--scores", action="store_true", help="only those scored below min_score")
+    s.add_argument("--mine", action="store_true", help="only those you marked Not interested / Rejected")
+    s.set_defaults(fn=cmd_forget)
 
     s = sub.add_parser("detect", help="show which crawler a careers URL will use")
     s.add_argument("url", nargs="+")
